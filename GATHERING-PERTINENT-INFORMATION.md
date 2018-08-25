@@ -4,7 +4,9 @@
 
 ## Need statement
 
-    "Styles and patterns are to be created on cylindrical objects like flower vase , bottle,glass,etc. there is a need for a machine which automates the process" .
+    "Design a machine which can make styles and patterns which are to be created on cylindrical objects like flower vase , 
+     
+     bottle,glass,etc. there is a need for a machine which automates the process" .
 
 
    Objectives:
@@ -14,9 +16,14 @@
               2.It should be able to draw on cylindrical objects like bottles , vase, etc.
 
 
- Problem definition;
+ Problem definition:
 
-                    design a cylindrical drawing robot which should be safe to use, and should be able to draw on 
+                   "Design a machine which can make styles and patterns which are to be created on cylindrical objects 
+                    
+                    like flower vase , bottle,glass,etc. there is a need for a machine which automates the process" .
+                     
+                    Design a cylindrical drawing robot which should be safe to use, and should be able to draw on 
+                    
                     cylindrical objects.
                     
 
@@ -37,9 +44,15 @@
 
                 
 ## Problem defination ;
-
-                        Design a cylindrical drawing robot which should be portable , capaity should be 3hrs /day , budjet 
-                        should not exceed more than 4000.
+                   "Design a machine which can make styles and patterns which are to be created on cylindrical objects 
+                    
+                    like flower vase , bottle,glass,etc. there is a need for a machine which automates the process" .
+                     
+                    Design a cylindrical drawing robot which should be safe to use, and should be able to draw on 
+                    
+                    cylindrical objects.It should be portable , capaity should be 3hrs /day , budjet should not exceed 
+                    
+                    more than 4000.
 
 
 # Functions;
