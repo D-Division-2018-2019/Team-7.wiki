@@ -129,6 +129,7 @@ MECHANISM OF SERVO MOTOR:-
                             and more precisely,with less overshooting.        
            
 
+![solidering wire](https://upload.wikimedia.org/wikipedia/commons/3/3d/60-40_Solder.jpg)
    
                                         
                              
