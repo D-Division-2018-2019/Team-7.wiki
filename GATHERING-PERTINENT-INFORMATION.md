@@ -92,7 +92,7 @@ MECHANISM OF BREAD BOARD:-
                     melting or using filler metal which is having a low melting point compared to adjoining metals.
 
                     
-                   
+![servo motor](https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)                   
 
 
 
