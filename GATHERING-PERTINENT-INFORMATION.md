@@ -9,18 +9,16 @@
              
                   bolts,pen holder,PCB or bread board,power supply,servo motors,soldering wire,screw 
 
-                  driver,drilling machine,softwares like-arduino IDE,matlab with arduino IO.
-
-  
-  >  _WORKING PRINCIPLE OF STEPPER MOTOR_:-
-               
+                  driver,drilling machine,softwares like-arduino IDE,matlab with arduino
+  ![stepper motor](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg)          
+    >  _WORKING PRINCIPLE OF STEPPER MOTOR_:-
                   Stepper motor is a speacially designed DC motor that can be 
                 
                   driven by giving excitation pulses to the phase vindings they cannot be driven by just connecting the 
 
                   positive and negative leads of the power supply the motor moves in steps according to this sequence.              
                    
-                  https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg
+                  
 
            
 _IMFORMATION ABOUT STEPPER MOTOR_:- 
@@ -42,7 +40,7 @@ MECHANISM OF STEPPER MOTOR:-
  
                    is carefully sized to the application. Stepper motor's are similar to switched reluctance motors.
 
-\
+![bread board](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png) 
 WORKING PRINCIPLE OF BREAD BOARD:-
 
                    'Bread board' is a great tool to design and test your circuits. You do not need to solder wires and 
