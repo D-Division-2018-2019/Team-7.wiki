@@ -132,8 +132,10 @@ MECHANISM OF SERVO MOTOR:-
 ![solidering wire](https://upload.wikimedia.org/wikipedia/commons/3/3d/60-40_Solder.jpg)
    
                                         
-                             
-                   
+ INFORMATION ABOUT SOLDERING:-                            
+    
+                                  
+                                     
                  
                    
                   
