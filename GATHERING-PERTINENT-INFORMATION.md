@@ -18,7 +18,7 @@
 
                   positive and negative leads of the power supply the motor moves in steps according to this sequence.              
                    
-                https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg
+                  https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg
 
                   
                    
