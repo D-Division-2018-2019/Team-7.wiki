@@ -102,9 +102,18 @@ INFORMATION ABOUT SERVO MOTOR:-
                                coupled to a sensor for position feedback.Servo motors are used in application such as
                                robotics,CNC machinery or automated manufacture
 
-WORKING PRINCIPLES OF SERVO MOTORS 
+WORKING PRINCIPLES OF SERVO MOTORS:-
 
-                  
+                                     This error signals acts as the input for motor  and motor starts rotating .Now motor 
+                                    shaft is connected with potentiometer as the motor rotates so the potentiometer and 
+                                    it will generate a signal. So as the potentiometers angular position changes,its 
+                                     output feedback signal changes
+
+MECHANISM OF SERVO MOTOR:-
+
+   
+                                        
+                             
                    
                  
                    
