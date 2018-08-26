@@ -2,7 +2,8 @@
 
  ##  Information :
 
-                  This is the machine which can make varieties of designs on cylindrical objects like glasses , flower vase,
+                  This is the machine which can make varieties of designs on cylindrical objects like glasses , flower 
+                   vase,
              
                   bottles,etc. The components used are -stepper motor,cylindrical objects, marker,nut and 
              
@@ -10,15 +11,90 @@
 
                   driver,drilling machine,softwares like-arduino IDE,matlab with arduino IO.
 
-     _WORKING PRINCIPLE OF STEPPER MOTOR_:-
+  
+  >  _WORKING PRINCIPLE OF STEPPER MOTOR_:-
                
-                  Stepper motor works on the principle :- Stepper motor is a speacially designed DC motor that can be 
+                  Stepper motor is a speacially designed DC motor that can be 
                 
                   driven by giving excitation pulses to the phase vindings they cannot be driven by just connecting the 
 
                   positive and negative leads of the power supply the motor moves in steps according to this sequence.              
                    
                   https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg
+
+           
+_IMFORMATION ABOUT STEPPER MOTOR_:- 
+                     
+                  A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
+         
+                  a number of equal steps.The motors position can then be commanded to move and hold at one of these steps 
+ 
+                  without any position sensor for feedback (an open-loop controller)'as long as the motor is carefully 
+
+                  sized to the application in respect to torque and speed.
+
+
+MECHANISM OF STEPPER MOTOR:-
+
+                   A 'stepper motor' is an electromechanical device. It converts electrical power into mechanical power.
+
+                   the motor's position can be controlled accurately without any feedback mechanism' as long as the motor 
+ 
+                   is carefully sized to the application. Stepper motor's are similar to switched reluctance motors.
+
+\
+WORKING PRINCIPLE OF BREAD BOARD:-
+
+                   'Bread board' is a great tool to design and test your circuits. You do not need to solder wires and 
+
+                    components to make a circuit while using a bread board. It is easier to mount components and refuse 
+  
+                    them.Since,components are not soldered you can change your circuit design at any point without any 
+           
+                    hassle.
+
+
+_INFORMATION ABOUT BREAD BOARD_:-
+
+
+                    A 'BREAD BOARD' is a construction base for prototyping of electonics. Originally it was literally a 
+
+                    a bread board, a poished piece of wood used for slicing bread. In the 1970's the solderness bread 
+
+                    board (a.k.a, plugboard,a terminal array board) became available and nowadays the term 'breadboard'
+
+                    is commonly used to refer to these.Because the solderness bread board does not require soldering' it 
+
+                    is reusable. This makes it easy to use for creating temporary prototypes and experimenting with the 
+
+                    circuit design.For this reason, solderness breadboard types did not have this property. A strip 
+
+                    board(veroboard) and similar prototyping printed circuitboards,which are used to build semi-permanent 
+
+                    soldered prototypes or one -off's cannot easily be refused. A veriety of electronic systems maybe 
+
+                    prototyped by using bread boards,from small analog and digital circuits to complete central processing 
+
+                    units(cpu's).
+
+
+MECHANISM OF BREAD BOARD:-
+
+                    In electronics,protyping is required'which can be done using the soldering procedure.But it is not 
+
+                    economical, not reusableand causes loss of electrical and electronics components.Prototyping can be 
+
+                    defined as creating a sample of a product or circuit for testing,analyzing which is used for enhancing 
+
+                    original product or circuit.in this prototyping process'the components are connected  together by 
+
+                    melting or using filler metal which is having a low melting point compared to adjoining metals.
+
+                    
+                   
+
+
+
 
                   
                    
