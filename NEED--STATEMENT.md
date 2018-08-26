@@ -13,10 +13,21 @@
 
               1.machine should be safe to use.
                 
-              2.It should be able to draw on cylindrical objects like bottles , vase, etc.
+              2.Ability to design on cylindrical surfaces.
 
+              3.Timing of drawing the design.
+
+              4.Portability.
+
+  
+
+             |Objectives|safety|portability|timing|designing designs|
+              ----------|------|-----------|------|-----------------
+              
 
  Problem definition:
+
+ Version 1.1:
 
                    "Design a machine which can make styles and patterns which are to be created on cylindrical objects 
                     
@@ -43,7 +54,10 @@
                 6.machine should be small as posible
 
                 
-## Problem defination ;
+## Problem defination:
+
+   Version 1.2:
+
                    "Design a machine which can make styles and patterns which are to be created on cylindrical objects 
                     
                     like flower vase , bottle,glass,etc. there is a need for a machine which automates the process" .
@@ -68,7 +82,9 @@
               5.it should be able to indicate the process.
 
 
-# Problem Defination;
+# Problem Defination:
+
+ version 1.3:
 
                      Design a cylindrical drawing robot,  which should be able to make styles and patterns on cylindrical 
 
