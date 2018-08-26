@@ -95,7 +95,14 @@ MECHANISM OF BREAD BOARD:-
 ![servo motor](https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)                   
 
 
+INFORMATION ABOUT SERVO MOTOR:-
 
+                                A servo motor is a rotary actuator or linear actuator that allows for precise control of 
+                               angular or linear position ,velocity and acceleration.It consists of a suitable motor 
+                               coupled to a sensor for position feedback.Servo motors are used in application such as
+                               robotics,CNC machinery or automated manufacture
+
+WORKING PRINCIPLES OF SERVO MOTORS 
 
                   
                    
