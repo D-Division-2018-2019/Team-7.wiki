@@ -252,6 +252,13 @@ FIG-ARDUINO CHIP[8]
 
 ## # LINKS:-
 
-1. 
+1. INFORMATION -the link used is (https://www.instructables.com/id/Drawing-Robot/)
+2. STEPPER MOTOR-The link used is(https://en.wikipedia.org/wiki/Stepper_motor)
+* STEPPER MOTOR PRINCIPLE-The link used(https://embedjournal.com/stepper-motors-introduction-and-working-principle/)
+* STEPPER MOTOR MECHANISM-The link used(https://www.elprocus.com/stepper-motor-types-advantages-applications/)
+3.BREAD BOARD-The link used(https://en.wikipedia.org/wiki/Breadboard)
+*BREAD BOARD PRINCIPLE-The link used(https://www.engineersgarage.com/insight/how-breadboard-works)
+*BREAD BOARD MECHANISM-The link used(https://www.elprocus.com/a-brief-on-breadboard-basics-and-connections/)
+4.
                    
                   
