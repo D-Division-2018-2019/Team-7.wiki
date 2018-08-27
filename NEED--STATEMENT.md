@@ -65,7 +65,7 @@
                     
                 4.design should be made with markers.
 
-                5.working capacity - minimum of 3 hrs per day
+                5.working capacity - minimum 3 hrs per day
 
                 6.machine should be small as posible
 
@@ -82,9 +82,9 @@
 
                    it should design the given pattern. The size of the object given is 20 cm in length, 6 cm in diameter,
 
-                   the budjet of the machine should not exceed Rs.4000,it should be portable,it should make designs with 
+                   the budjet of the machine should not exceed Rs.4000, it should make designs with 
 
-                   markers,it should work for 3hrs/day, and the machine should be small as possible. 
+                   markers,it should work for minimum of 3hrs/day, and the machine should be small as possible. 
                     
                    
 
