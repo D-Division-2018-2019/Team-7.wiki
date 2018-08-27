@@ -170,7 +170,7 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
                             and more precisely,with less overshooting.        
            
 
-![solidering wire](https://upload.wikimedia.org/wikipedia/commons/3/3d/60-40_Solder.jpg)
+![arduino ide](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)
    
                                         
  INFORMATION ABOUT ARDUINO CHIP:-
