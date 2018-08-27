@@ -1,24 +1,34 @@
-# GATHERING PERTINENT INFORMATION 
-## # # PROBLEM DEFINITION:-
+# GATHERING PERTINENT INFORMATION:
+##  PROBLEM DEFINITION:-
 
-The cylindrical objects were made by handmade machines and due to this there was a lot of time wasted the people  used to feel  very difficult to draw the designs through handmade machines  and there were many problems faced like there may be some mistakes may happen and the people to prepare  a designed object it will take a week or more than 3 to 5 days so due to this people may face many problems like this and the people face more difficulty in drawing the design in glass and  it will take more time to prepare a single design
+As the today's world is moving rapidly towards the automation and robotic there is a need for many machines which 
 
-## #PROBLEM SOLUTION:-
+could carry out the functions . Here is a similar kind of problem where today mainly in country like India to make  the 
 
-So due to the above problem faced by the people.Here is a solution we are preparing a cylindical drawing robot where the people will give input in computer it will be designed so there is less time consumed and there will be no mistakes will happen and the people draw any type of the objects or any designs may made by them the robot will draw the accurate designs made by the people in the computer and due to this the people may prepare more number of designs in short period of time and due to these robot people may earn more income.so this robot helps the people in many ways and makes the people life easy way to go
+designs on cylindrical(curved) surfaces like bottles , glasses , flower vase ,etc is difficult.Mainly in some states 
+
+it is made by hands , which may also result in lot of time consuming and also a lot of damage in resource . 
+ 
+
+## PROBLEM SOLUTION:-
+
+So due to the above problem faced by the people.Here is a solution which we are preparing a cylindrical drawing robot 
+
+where the user can design a pattern which ever he likes in a computer , and the inputs from the computer are taken
+
+by the device which will print on the source(cylindrical objects) placed in it . It will also results in a saving of 
+
+resource , time , etc.  
+
 
 
  ##  Information
 
-This is the machine which can make varieties of designs on cylindrical objects like glasses ,
-
-flower  vase, bottles,etc. 
+This is the machine which can make varieties of designs on cylindrical objects like glasses ,flower  vase, bottles,etc. 
                       
-The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
+The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen holder,PCB or bread board,power 
 
-holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,drilling 
-    
- machine,softwares like-arduino IDE,matlab with arduino,
+supply,servo motors,soldering wire,screw driver,drilling machine,softwares like-arduino IDE,matlab with arduino,
 
 # STEPPER MOTOR
 
@@ -252,13 +262,6 @@ FIG-ARDUINO CHIP[8]
 
 ## # LINKS:-
 
-1. INFORMATION -the link used is (https://www.instructables.com/id/Drawing-Robot/)
-2. STEPPER MOTOR-The link used is(https://en.wikipedia.org/wiki/Stepper_motor)
-* STEPPER MOTOR PRINCIPLE-The link used(https://embedjournal.com/stepper-motors-introduction-and-working-principle/)
-* STEPPER MOTOR MECHANISM-The link used(https://www.elprocus.com/stepper-motor-types-advantages-applications/)
-3.BREAD BOARD-The link used(https://en.wikipedia.org/wiki/Breadboard)
-*BREAD BOARD PRINCIPLE-The link used(https://www.engineersgarage.com/insight/how-breadboard-works)
-*BREAD BOARD MECHANISM-The link used(https://www.elprocus.com/a-brief-on-breadboard-basics-and-connections/)
-4.
+1. 
                    
                   
