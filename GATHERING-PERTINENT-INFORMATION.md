@@ -290,5 +290,16 @@ FIG-ARDUINO CHIP[8]
 3. SERVO MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)
 * SERVO MOTOR DIAGRAM-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)
 4. ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)
-* ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)                
+* ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)
+
+##  Videos link:
+
+1. https://www.youtube.com/watch?v=YLS2vd2dFz0 
+
+2. https://www.youtube.com/watch?v=YQHHWhKTq0Q
+
+3. https://www.youtube.com/watch?v=ZryHyVCNroU
+
+4. https://www.instructables.com/id/DIY-Arduino-controlled-Egg-Bot/
+                                   
                   
