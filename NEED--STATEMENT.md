@@ -1,4 +1,4 @@
-#_ CYLINDRICAL DRAWING ROBOT_
+# CYLINDRICAL DRAWING ROBOT
 
 ## Need statement
 
@@ -21,10 +21,14 @@
 
              |Objectives        |safety|portability|timing|designing patterns|
              |------------------|------|-----------|------|------------------|
-             |safety            | **** |           |      |                  |
-             |portability       |      | *****     |      |                  |
-             |timing            |      |           | *****|                  |
-             |designing pattern |      |           |      |   *******        |
+             |                  |      |           |      |                  | 
+             |safety            | **** |  1        | 1    |        1         |
+             |                  |      |           |      |                  | 
+             |portability       |  0   | *****     | 0    |        1         |
+             |                  |      |           |      |                  |
+             |timing            |  0   |  1        | *****|        1         |
+             |                  |      |           |      |                  |
+             |designing pattern |  0   |  0        | 0    |   *******        |
              -----------------------------------------------------------------
 
  Problem definition:
