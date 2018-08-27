@@ -266,6 +266,16 @@ FIG-ARDUINO CHIP[8]
 
 ## # LINKS:-
 
-1. 
+1.INFORMATION ABOUT CYLINDRICAL ROBOT-THE LINK USED IS(https://www.instructables.com/id/Drawing-Robot/)
+2.STEPPER MOTOR-THE LINK USED IS(https://en.wikipedia.org/wiki/Stepper_motor)
+* STEPPER MOTOR WORKING PRINCIPLE-THE LINK USED(https://embedjournal.com/stepper-motors-introduction-and-working-principle/)
+* STEPPER MOTOR MECHANISM-THE LINK USED(https://www.elprocus.com/stepper-motor-types-advantages-applications/)
+3. BREAD BOARD-THE LINK USED(https://en.wikipedia.org/wiki/Breadboard)
+* BREAD BOARD WORKING PRINCIPLE-THE LINK USED(https://www.engineersgarage.com/insight/how-breadboard-works)
+* BREAD BOARD MECHANISM-THE LINK USED(https://www.elprocus.com/a-brief-on-breadboard-basics-and-connections/)
+4. SERVO MOTOR-THE LINK USED(https://en.wikipedia.org/wiki/Servomotor)
+* SERVO MOTOR WORKING PRINCIPLE-THE LINK USED(https://circuitdigest.com/article/servo-motor-basics)
+* SERVO MOTOR MECHANISM-THE LINK USED(https://en.wikipedia.org/wiki/Servomechanism)
+5. 
                    
                   
