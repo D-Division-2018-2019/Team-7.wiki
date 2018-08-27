@@ -2,9 +2,11 @@
 
 ## Need statement
 
+
 "Design a machine which can make styles and patterns which are to be created on cylindrical objects 
 
  like flower vase , bottle,glass,etc. It should make these work automatically.
+
 
  Objectives:
 
@@ -40,6 +42,7 @@ Rank wise order of objectives:
  Problem definition:
 
  Version 1.1:
+
 
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
