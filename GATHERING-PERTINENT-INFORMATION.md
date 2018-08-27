@@ -176,29 +176,47 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
  INFORMATION ABOUT ARDUINO CHIP:-
 
                                   It consists of both a physical programmable circuit board(often referred to as 
-                                  microcontroller) and a piece of software, or IDE (INTEGRATED DEVELOPMENT 
+
+                                  microcontroller) and a piece of software, or IDE (INTEGRATED DEVELOPMENT
+ 
                                   ENVIRONMENT)that runs on your computer,used to write and upload code to the physical 
+
                                   board 
 
 HOW TO PROGRAM A ARDUINO IDE:-
 
-                                 THE ARDUINO INTEGRATED DEVELOPMENT ENVIRONMENT(IDE) is a cross-platform application (for 
-                                 windows, macOS,linux) that is written in the programming language JAVA.It originated from 
-                                 the IDE for the languages PROCESSING and WIRRING. It includes code editor with features 
-                                 such as text cutting and pasting ,searching and replacing text ,automatic indenting , 
+                                 THE ARDUINO INTEGRATED DEVELOPMENT ENVIRONMENT(IDE) is a cross-platform application (for
+ 
+                                 windows, macOS,linux) that is written in the programming language JAVA.It originated from
+ 
+                                 the IDE for the languages PROCESSING and WIRRING. It includes code editor with features
+ 
+                                 such as text cutting and pasting ,searching and replacing text ,automatic indenting,
+ 
                                  brace matching ,and syntax highlighting, and provides simple one-click mechanism to 
-                                 compile and upload programs to an Arduino board. It also contains a message area , a text 
+
+                                 compile and upload programs to an Arduino board. It also contains a message area , a text
+ 
                                  console, a toolbar with buttons for common functions and a hierarchy of operation menus.
+
                                  The source code for the IDE is released under the GNU, (GENERAL PUBLIC LICENSE ) 
                                  
-                                  The Arduino IDE supports the languages C and C++ using special rules of code 
+                                  The Arduino IDE supports the languages C and C++ using special rules of code
+ 
                                   structuring.The Arduino IDE supplies a software liabary from the wiring project,which 
+
                                   provides many common input and output procedures.User-written code only reqires two 
-                                  basic functions,for starting the sktech and the main program loop,that are complied and 
+
+                                  basic functions,for starting the sktech and the main program loop,that are complied and
+ 
                                   linked with a program stub main() into an executable cyclic executive program with the 
+
                                   GNC TOOLCHAIN aslo included with the IDE distribution.The Arduino IDE employs the 
+
                                   program avrdude to convert the executable code into a text file in hexadecimal 
-                                  encoding that is loaded into the Arduino board by a loader program in the board's 
+
+                                  encoding that is loaded into the Arduino board by a loader program in the board's
+ 
                                   firmware    
        
     
