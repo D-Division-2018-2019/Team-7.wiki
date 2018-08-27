@@ -4,7 +4,9 @@
 
                   This is the machine which can make varieties of designs on cylindrical objects like glasses , flower 
                    
-                  vase, bottles,etc. The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
+                  vase, bottles,etc. 
+                      
+                  The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
 
                   holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,drilling 
     
