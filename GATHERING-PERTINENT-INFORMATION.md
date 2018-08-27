@@ -12,19 +12,13 @@
 
 ![stepper motor](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) 
 
-  _WORKING PRINCIPLE OF STEPPER MOTOR_:-
+FIG-STEPPER MOTOR 
 
-
-                  Stepper motor is a speacially designed DC motor that can be 
-                
-                  driven by giving excitation pulses to the phase vindings they cannot be driven by just connecting the 
-
-                  positive and negative leads of the power supply the motor moves in steps according to this sequence.              
-                   
+ 
                   
 
            
-_IMFORMATION ABOUT STEPPER MOTOR_:- 
+_# INFORMATION ABOUT STEPPER MOTOR_:- 
                      
                   A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
          
@@ -34,8 +28,16 @@ _IMFORMATION ABOUT STEPPER MOTOR_:-
 
                   sized to the application in respect to torque and speed.
 
+ # _WORKING PRINCIPLE OF STEPPER MOTOR_:-
 
-MECHANISM OF STEPPER MOTOR:-
+
+                  Stepper motor is a speacially designed DC motor that can be 
+                
+                  driven by giving excitation pulses to the phase vindings they cannot be driven by just connecting the 
+
+                  positive and negative leads of the power supply the motor moves in steps according to this sequence.              
+                   
+# MECHANISM OF STEPPER MOTOR:-
 
                    A 'stepper motor' is an electromechanical device. It converts electrical power into mechanical power.
 
@@ -43,6 +45,8 @@ MECHANISM OF STEPPER MOTOR:-
  
                    is carefully sized to the application. Stepper motor's are similar to switched reluctance motors.
 
+
+# BREAD BOARD:-
 ![bread board](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png) 
 WORKING PRINCIPLE OF BREAD BOARD:-
 
@@ -55,7 +59,7 @@ WORKING PRINCIPLE OF BREAD BOARD:-
                     hassle.
 
 
-_INFORMATION ABOUT BREAD BOARD_:-
+# _INFORMATION ABOUT BREAD BOARD_:-
 
 
                     A 'BREAD BOARD' is a construction base for prototyping of electonics. Originally it was literally a 
@@ -79,7 +83,7 @@ _INFORMATION ABOUT BREAD BOARD_:-
                     units(cpu's).
 
 
-MECHANISM OF BREAD BOARD:-
+# MECHANISM OF BREAD BOARD:-
 
                     In electronics,protyping is required'which can be done using the soldering procedure.But it is not 
 
@@ -95,7 +99,7 @@ MECHANISM OF BREAD BOARD:-
 ![servo motor](https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)                   
 
 
-INFORMATION ABOUT SERVO MOTOR:-
+# ## # INFORMATION ABOUT SERVO MOTOR:-
 
                                 A servo motor is a rotary actuator or linear actuator that allows for precise control of
  
@@ -105,7 +109,7 @@ INFORMATION ABOUT SERVO MOTOR:-
 
                                robotics,CNC machinery or automated manufacture
 
-WORKING PRINCIPLES OF SERVO MOTORS:-
+## # WORKING PRINCIPLES OF SERVO MOTORS:-
 
                                      This error signals acts as the input for motor  and motor starts rotating .Now motor
  
@@ -115,7 +119,7 @@ WORKING PRINCIPLES OF SERVO MOTORS:-
  
                                      output feedback signal changes
 
-MECHANISM OF SERVO MOTOR:-
+## MECHANISM OF SERVO MOTOR:-
 
                            A servo motor is a close-loop servo mechanism that uses position feedback to control its motion
  
@@ -153,42 +157,11 @@ MECHANISM OF SERVO MOTOR:-
 ![solidering wire](https://upload.wikimedia.org/wikipedia/commons/3/3d/60-40_Solder.jpg)
    
                                         
- INFORMATION ABOUT ARDUINO IDE:-
+ INFORMATION ABOUT ARDUINO CHIP:-
 
-                                  Arduino consists of both a physical programmable circuit board (often reffered to as a 
-
-                                  microcontroller ) and a picece of software or IDE (INTERGATED DEVELOPMENT ENVIRONMENT)
-
-                                  that runs on your computer used to write and upload computer code to the physical board.
-                                                                
-  HOW TO PROGRAM A ARDUINO IDE:-
-
-                                 The arduino intergrated development environment(IDE) is a cross platform application
- 
-                                  (windows,macOS,linux) that is written in the programming language JAVA.it originates
- 
-                                 from the IDE from the languages PROCESSING and WIRING. It includes a code editor with the
- 
-                                 features such as text cutting and pasting ,searching and replacing text,automatic
- 
-                                 indenting ,BRACE MATCHING and syntax highlighting and provides simple ## one click 
-
-                                 mechanism to compile and upload programs to an Arduino board. It also contains message 
-
-                                 area, a text console,a toolbar with buttons for common functions and a hierarchy of 
-
-                                 operation menus. the source code for IDE is released under the GNU GENERAL PUBLIC LICENCE 
-
-                                 version2   
+                                  Arduino chip                             
+    
                                   
-                                 The Arduino IDE supports the languages C and C++ using special rules of code structuring. 
-                                 the Arduino IDE supplies a SOFTWARE LIABARY from the wiring project, which provides many 
-                                 common input and output procedures.User written code only requires two basic functions,
-                                 for starting the sketch and the main program loop, that are complied and linked with a
-                                 program stub main() into an executable CYCLIC EXECUTIVE program with the GNC 
-                                 TOOLCHAIN,asloincludes with the IDE distribution.The arduino IDE employs the program 
-                                 avrdude to convert the executable code into a text file in hexadecimal encoding that is
-                                 loaded into the Arduino board by a loader program in the board's frimware. 
                                      
                  
                    
