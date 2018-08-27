@@ -8,17 +8,17 @@ The cylindrical objects were made by handmade machines and due to this there was
 So due to the above problem faced by the people.Here is a solution we are preparing a cylindical drawing robot where the people will give input in computer it will be designed so there is less time consumed and there will be no mistakes will happen and the people draw any type of the objects or any designs may made by them the robot will draw the accurate designs made by the people in the computer and due to this the people may prepare more number of designs in short period of time and due to these robot people may earn more income.so this robot helps the people in many ways and makes the people life easy way to go
 
 
- ##  Information :
+ ##  Information
 
-                  This is the machine which can make varieties of designs on cylindrical objects like glasses ,
+This is the machine which can make varieties of designs on cylindrical objects like glasses ,
 
-                  flower  vase, bottles,etc. 
+flower  vase, bottles,etc. 
                       
-                  The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
+The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
 
-                  holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,drilling 
+holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,drilling 
     
-                  machine,softwares like-arduino IDE,matlab with arduino,
+ machine,softwares like-arduino IDE,matlab with arduino,
 
 # STEPPER MOTOR
 
@@ -30,32 +30,32 @@ FIG-STEPPER MOTOR[1]
            
 ##  INFORMATION ABOUT STEPPER MOTOR:- 
                      
-                  A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
+A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
          
-                  a number of equal steps.The motors position can then be commanded to move and hold at one of these steps 
+a number of equal steps.The motors position can then be commanded to move and hold at one of these steps 
  
-                  without any position sensor for feedback (an open-loop controller)'as long as the motor is carefully 
+without any position sensor for feedback (an open-loop controller)'as long as the motor is carefully 
 
-                  sized to the application in respect to torque and speed.
+sized to the application in respect to torque and speed.
 
  ## WORKING PRINCIPLE OF STEPPER MOTOR:-
 
-                  Stepper motor is a speacially designed DC motor that can be 
+Stepper motor is a speacially designed DC motor that can be 
                 
-                  driven by giving excitation pulses to the phase vindings they cannot be driven by just connecting the 
+driven by giving excitation pulses to the phase vindings they cannot be driven by just connecting the 
 
-                  positive and negative leads of the power supply the motor moves in steps according to this sequence.              
+positive and negative leads of the power supply the motor moves in steps according to this sequence.              
         
 ![stepper motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u)           
 FIG-STEPPER MOTOR[2]
 
 ##  MECHANISM OF STEPPER MOTOR:-
 
-                   A 'stepper motor' is an electromechanical device. It converts electrical power into mechanical power.
+A 'stepper motor' is an electromechanical device. It converts electrical power into mechanical power.
 
-                   the motor's position can be controlled accurately without any feedback mechanism' as long as the motor 
+the motor's position can be controlled accurately without any feedback mechanism' as long as the motor 
  
-                   is carefully sized to the application. Stepper motor's are similar to switched reluctance motors.
+is carefully sized to the application. Stepper motor's are similar to switched reluctance motors.
 
 
                                                  
@@ -68,36 +68,37 @@ FIG-BREAD BOARD[3]
 ## INFORMATION ABOUT BREAD BOARD:-
 
 
-                    A 'BREAD BOARD' is a construction base for prototyping of electonics. Originally it was literally a 
+A 'BREAD BOARD' is a construction base for prototyping of electonics. Originally it was literally a 
 
-                    a bread board, a poished piece of wood used for slicing bread. In the 1970's the solderness bread 
+a bread board, a poished piece of wood used for slicing bread. In the 1970's the solderness bread 
 
-                    board (a.k.a, plugboard,a terminal array board) became available and nowadays the term 'breadboard'
+board (a.k.a, plugboard,a terminal array board) became available and nowadays the term 'breadboard'
 
-                    is commonly used to refer to these.Because the solderness bread board does not require soldering' it 
+is commonly used to refer to these.Because the solderness bread board does not require soldering' it 
 
-                    is reusable. This makes it easy to use for creating temporary prototypes and experimenting with the 
+is reusable. This makes it easy to use for creating temporary prototypes and experimenting with the 
 
-                    circuit design.For this reason, solderness breadboard types did not have this property. A strip 
+circuit design.For this reason, solderness breadboard types did not have this property. A strip 
 
-                    board(veroboard) and similar prototyping printed circuitboards,which are used to build semi-permanent 
+board(veroboard) and similar prototyping printed circuitboards,which are used to build semi-permanent 
 
-                    soldered prototypes or one -off's cannot easily be refused. A veriety of electronic systems maybe 
+soldered prototypes or one -off's cannot easily be refused. A veriety of electronic systems maybe 
 
-                    prototyped by using bread boards,from small analog and digital circuits to complete central processing 
+prototyped by using bread boards,from small analog and digital circuits to complete central processing 
 
-                    units(cpu's).
+units(cpu's).
 
 
 ##  WORKING PRINCIPLE OF BREAD BOARD:-
 
-                   'Bread board' is a great tool to design and test your circuits. You do not need to solder wires and 
 
-                    components to make a circuit while using a bread board. It is easier to mount components and refuse 
+'Bread board' is a great tool to design and test your circuits. You do not need to solder wires and 
+
+components to make a circuit while using a bread board. It is easier to mount components and refuse 
   
-                    them.Since,components are not soldered you can change your circuit design at any point without any 
+them.Since,components are not soldered you can change your circuit design at any point without any 
            
-                    hassle.
+hassle.
 
 
 ![bread board](https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)
@@ -105,15 +106,16 @@ FIG-BREAD BOARD[4]
 
 
  ## MECHANISM OF BREAD BOARD:-
-                    In electronics,protyping is required'which can be done using the soldering procedure.But it is not 
 
-                    economical, not reusableand causes loss of electrical and electronics components.Prototyping can be 
+In electronics,protyping is required'which can be done using the soldering procedure.But it is not 
 
-                    defined as creating a sample of a product or circuit for testing,analyzing which is used for enhancing 
+economical, not reusableand causes loss of electrical and electronics components.Prototyping can be 
 
-                    original product or circuit.in this prototyping process'the components are connected  together by 
+defined as creating a sample of a product or circuit for testing,analyzing which is used for enhancing 
 
-                    melting or using filler metal which is having a low melting point compared to adjoining metals.
+original product or circuit.in this prototyping process'the components are connected  together by 
+
+melting or using filler metal which is having a low melting point compared to adjoining metals.
 
                     
 # SERVO MOTOR
@@ -124,23 +126,23 @@ FIG-SERVO MOTOR[5]
 
 ##  INFORMATION ABOUT SERVO MOTOR:-
 
-                                A servo motor is a rotary actuator or linear actuator that allows for precise control of
+A servo motor is a rotary actuator or linear actuator that allows for precise control of
  
-                               angular or linear position ,velocity and acceleration.It consists of a suitable motor
- 
-                               coupled to a sensor for position feedback.Servo motors are used in application such as
+angular or linear position ,velocity and acceleration.It consists of a suitable motor
 
-                               robotics,CNC machinery or automated manufacture
+coupled to a sensor for position feedback.Servo motors are used in application such as
+
+robotics,CNC machinery or automated manufacture
 
  ##  WORKING PRINCIPLES OF SERVO MOTORS:-
 
-                                     This error signals acts as the input for motor  and motor starts rotating .Now motor
+ This error signals acts as the input for motor  and motor starts rotating .Now motor
  
-                                    shaft is connected with potentiometer as the motor rotates so the potentiometer and
+ shaft is connected with potentiometer as the motor rotates so the potentiometer and
  
-                                    it will generate a signal. So as the potentiometers angular position changes,its
+ it will generate a signal. So as the potentiometers angular position changes,its
  
-                                     output feedback signal changes
+ output feedback signal changes
 
  ![SERVO MOTOR](https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)
 
@@ -148,37 +150,37 @@ FIG-SERVO MOTOR[5]
 
 ##  MECHANISM OF SERVO MOTOR:-
 
-                           A servo motor is a close-loop servo mechanism that uses position feedback to control its motion
+A servo motor is a close-loop servo mechanism that uses position feedback to control its motion
  
-                           and final position.The input to its control its signal(either analogue or digital)representing 
+and final position.The input to its control its signal(either analogue or digital)representing 
 
-                           the position commanded for the output shaft.The motor is paired with some type of encoder
+the position commanded for the output shaft.The motor is paired with some type of encoder
 
-                           to provide position and speed feedback.In the simplest case, only the position is measured.The
+to provide position and speed feedback.In the simplest case, only the position is measured.The
 
-                           measured position of the ouput is compared to the command position, the external input to the 
+measured position of the ouput is compared to the command position, the external input to the 
 
-                           controller.If the output position differs from that required,an error signal is generated which
+controller.If the output position differs from that required,an error signal is generated which
 
-                           then causes the motor to rotate in either direction ,as needed to bring the output shaft to the
+then causes the motor to rotate in either direction ,as needed to bring the output shaft to the
 
-                           appropriate position.As he position approach,the error signal reduces to zero and the motor
+appropriate position.As he position approach,the error signal reduces to zero and the motor
  
-                           stops.The very simplest servomotors use position-only sensing via a potentiometer and bang-bang
+stops.The very simplest servomotors use position-only sensing via a potentiometer and bang-bang
  
-                            control of their motor, the motor always rotates at full speed (or is stopped).This type of
+control of their motor, the motor always rotates at full speed (or is stopped).This type of
  
-                             servomotor is not widely used in industrial motion control but it forms the basis of the
+servomotor is not widely used in industrial motion control but it forms the basis of the
  
-                            simple and cheap servos used for radio-controlled models.More sophisticated servomotors use
+simple and cheap servos used for radio-controlled models.More sophisticated servomotors use
 
-                            optical rotary encoders to measure the speed of the output shaft and a variable-speed drive
+optical rotary encoders to measure the speed of the output shaft and a variable-speed drive
  
-                            to control the motor speed.Both of these enhancements,usually in combination with a PID 
+to control the motor speed.Both of these enhancements,usually in combination with a PID 
 
-                            control algorithm, allow the servomotor to be brought to its commanded position more quickly
+control algorithm, allow the servomotor to be brought to its commanded position more quickly
  
-                            and more precisely,with less overshooting.        
+and more precisely,with less overshooting.        
            
 
 # ARDUINO CHIP
@@ -189,62 +191,67 @@ FIG-ARDUINO CHIP[7]
                                         
 ##  INFORMATION ABOUT ARDUINO CHIP:-
 
-                                  It consists of both a physical programmable circuit board(often referred to as 
+It consists of both a physical programmable circuit board(often referred to as 
 
-                                  microcontroller) and a piece of software, or IDE (INTEGRATED DEVELOPMENT
+microcontroller) and a piece of software, or IDE (INTEGRATED DEVELOPMENT
  
-                                  ENVIRONMENT)that runs on your computer,used to write and upload code to the physical 
+ENVIRONMENT)that runs on your computer,used to write and upload code to the physical 
 
-                                  board 
+board 
 
 ## HOW TO PROGRAM A ARDUINO IDE:-
 
-                                 THE ARDUINO INTEGRATED DEVELOPMENT ENVIRONMENT(IDE) is a cross-platform application (for
+THE ARDUINO INTEGRATED DEVELOPMENT ENVIRONMENT(IDE) is a cross-platform application (for
  
-                                 windows, macOS,linux) that is written in the programming language JAVA.It originated from
+windows, macOS,linux) that is written in the programming language JAVA.It originated from
  
-                                 the IDE for the languages PROCESSING and WIRRING. It includes code editor with features
+the IDE for the languages PROCESSING and WIRRING. It includes code editor with features
  
-                                 such as text cutting and pasting ,searching and replacing text ,automatic indenting,
+such as text cutting and pasting ,searching and replacing text ,automatic indenting,
  
-                                 brace matching ,and syntax highlighting, and provides simple one-click mechanism to 
+brace matching ,and syntax highlighting, and provides simple one-click mechanism to 
 
-                                 compile and upload programs to an Arduino board. It also contains a message area , a text
+compile and upload programs to an Arduino board. It also contains a message area , a text
  
-                                 console, a toolbar with buttons for common functions and a hierarchy of operation menus.
+console, a toolbar with buttons for common functions and a hierarchy of operation menus.
 
-                                 The source code for the IDE is released under the GNU, (GENERAL PUBLIC LICENSE ) 
+The source code for the IDE is released under the GNU, (GENERAL PUBLIC LICENSE ) 
                                  
-                                  The Arduino IDE supports the languages C and C++ using special rules of code
+The Arduino IDE supports the languages C and C++ using special rules of code
+
+structuring.The Arduino IDE supplies a software liabary from the wiring project,which 
+
+provides many common input and output procedures.User-written code only reqires two 
+
+basic functions,for starting the sktech and the main program loop,that are complied and
  
-                                  structuring.The Arduino IDE supplies a software liabary from the wiring project,which 
+linked with a program stub main() into an executable cyclic executive program with the 
 
-                                  provides many common input and output procedures.User-written code only reqires two 
+GNC TOOLCHAIN aslo included with the IDE distribution.The Arduino IDE employs the 
 
-                                  basic functions,for starting the sktech and the main program loop,that are complied and
+program avrdude to convert the executable code into a text file in hexadecimal 
+
+encoding that is loaded into the Arduino board by a loader program in the board's
  
-                                  linked with a program stub main() into an executable cyclic executive program with the 
-
-                                  GNC TOOLCHAIN aslo included with the IDE distribution.The Arduino IDE employs the 
-
-                                  program avrdude to convert the executable code into a text file in hexadecimal 
-
-                                  encoding that is loaded into the Arduino board by a loader program in the board's
- 
-                                  firmware    
+firmware    
        
     
  ![ARDUINO IDE](https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)
 FIG-ARDUINO CHIP[8]
                                                                                          
-        ##  HOW DOES ARDUINO WORK-
-                                 Arduino is an open-source electronics platform based on easy to use hardware and software
+ ##  HOW DOES ARDUINO WORK-
+                                
+ Arduino is an open-source electronics platform based on easy to use hardware and software
  
-                                 Arduino boards are able to read inputs-light on a sensor, a finger on a button,or a
+ Arduino boards are able to read inputs-light on a sensor, a finger on a button,or a
  
-                                 twitter message-and turn it into an output-activating a motor, turning on an LED,public
+ twitter message-and turn it into an output-activating a motor, turning on an LED,public
  
-                                 sheet something online     
+ sheet something online     
                  
+
+## # LINKS:-
+
+1. 
                    
                   
