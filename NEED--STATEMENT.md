@@ -2,9 +2,9 @@
 
 ## Need statement
 
-    "Design a machine which can make styles and patterns which are to be created on cylindrical objects like flower vase , 
-     
-     bottle,glass,etc. It should make these work automatically.
+    "Design a machine which can make styles and patterns which are to be created on cylindrical objects 
+
+     like flower vase , bottle,glass,etc. It should make these work automatically.
 
    Objectives:
 
