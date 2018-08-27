@@ -1,7 +1,11 @@
 # GATHERING PERTINENT INFORMATION 
 ## # # PROBLEM DEFINITION:-
 
-The cylindrical objects were made by handmade machines and due to this there was a lot of time used to get wasted the people life will be difficult to draw the designs through hand and there were many problems faced like there may be some mistakes may happen and the people to prepare it will take a week or more than 3 to 5 days so due to this people may face many problems like this and the people face more difficulty in drawing the design in glass it used to take more time to prepare a single design
+The cylindrical objects were made by handmade machines and due to this there was a lot of time wasted the people  used to feel  very difficult to draw the designs through handmade machines  and there were many problems faced like there may be some mistakes may happen and the people to prepare  a designed object it will take a week or more than 3 to 5 days so due to this people may face many problems like this and the people face more difficulty in drawing the design in glass and  it will take more time to prepare a single design
+
+## #PROBLEM SOLUTION:-
+
+So due to the above problem faced by the people.Here is a solution we are preparing a cylindical drawing robot where the people will give input in computer it will be designed so there is less time consumed and there will be no mistakes will happen and the people draw any type of the objects or any designs may made by them the robot will draw the accurate designs made by the people in the computer and due to this the people may prepare more number of designs in short period of time and due to these robot people may earn more income.so this robot helps the people in many ways and makes the people life easy way to go
 
 
  ##  Information :
