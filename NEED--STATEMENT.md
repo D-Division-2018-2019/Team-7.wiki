@@ -84,7 +84,7 @@
 
                    the budjet of the machine should not exceed Rs.4000, it should make designs with 
 
-                   markers,it should work for minimum of 3hrs/day, and the machine should be small as possible. 
+                   markers,it should work for minimum 3hrs/day, and the machine should be small as possible. 
                     
                    
 
@@ -117,7 +117,7 @@
 
                   design the pattern which are computerised, it must work automatically based on given orders, it should 
 
-                  move automatically , it must indicate the process of completion.
+                  move automatically , it must indicate the processes.
                     
 
                     
