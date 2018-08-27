@@ -17,10 +17,10 @@
 FIG-STEPPER MOTOR 
 
  
-                  
+                                               #  STEPPER MOTOR
 
            
-_# INFORMATION ABOUT STEPPER MOTOR_:- 
+_## # INFORMATION ABOUT STEPPER MOTOR_:- 
                      
                   A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
          
@@ -30,16 +30,18 @@ _# INFORMATION ABOUT STEPPER MOTOR_:-
 
                   sized to the application in respect to torque and speed.
 
- # _WORKING PRINCIPLE OF STEPPER MOTOR_:-
-
+ # ## _WORKING PRINCIPLE OF STEPPER MOTOR_:-
 
                   Stepper motor is a speacially designed DC motor that can be 
                 
                   driven by giving excitation pulses to the phase vindings they cannot be driven by just connecting the 
 
                   positive and negative leads of the power supply the motor moves in steps according to this sequence.              
-                   
-# MECHANISM OF STEPPER MOTOR:-
+        
+![stepper motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u)           
+
+
+###  MECHANISM OF STEPPER MOTOR:-
 
                    A 'stepper motor' is an electromechanical device. It converts electrical power into mechanical power.
 
@@ -48,9 +50,14 @@ _# INFORMATION ABOUT STEPPER MOTOR_:-
                    is carefully sized to the application. Stepper motor's are similar to switched reluctance motors.
 
 
-# BREAD BOARD:-
+                                                 
+                                                #  BREAD BOARD:-
+
 ![bread board](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png) 
-WORKING PRINCIPLE OF BREAD BOARD:-
+
+
+
+# ## WORKING PRINCIPLE OF BREAD BOARD:-
 
                    'Bread board' is a great tool to design and test your circuits. You do not need to solder wires and 
 
@@ -61,7 +68,10 @@ WORKING PRINCIPLE OF BREAD BOARD:-
                     hassle.
 
 
-# _INFORMATION ABOUT BREAD BOARD_:-
+![bread board](https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)
+
+
+## # _INFORMATION ABOUT BREAD BOARD_:-
 
 
                     A 'BREAD BOARD' is a construction base for prototyping of electonics. Originally it was literally a 
@@ -85,8 +95,8 @@ WORKING PRINCIPLE OF BREAD BOARD:-
                     units(cpu's).
 
 
-# MECHANISM OF BREAD BOARD:-
 
+ ## MECHANISM OF BREAD BOARD:-
                     In electronics,protyping is required'which can be done using the soldering procedure.But it is not 
 
                     economical, not reusableand causes loss of electrical and electronics components.Prototyping can be 
@@ -100,8 +110,12 @@ WORKING PRINCIPLE OF BREAD BOARD:-
                     
 ![servo motor](https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)                   
 
+                                       
+                                                  
+                                                #  STEPPER MOTOR
 
-# ## # INFORMATION ABOUT SERVO MOTOR:-
+
+##  ## INFORMATION ABOUT SERVO MOTOR:-
 
                                 A servo motor is a rotary actuator or linear actuator that allows for precise control of
  
@@ -111,7 +125,7 @@ WORKING PRINCIPLE OF BREAD BOARD:-
 
                                robotics,CNC machinery or automated manufacture
 
-## # WORKING PRINCIPLES OF SERVO MOTORS:-
+ ## WORKING PRINCIPLES OF SERVO MOTORS:-
 
                                      This error signals acts as the input for motor  and motor starts rotating .Now motor
  
@@ -121,7 +135,7 @@ WORKING PRINCIPLE OF BREAD BOARD:-
  
                                      output feedback signal changes
 
-## MECHANISM OF SERVO MOTOR:-
+## ## MECHANISM OF SERVO MOTOR:-
 
                            A servo motor is a close-loop servo mechanism that uses position feedback to control its motion
  
