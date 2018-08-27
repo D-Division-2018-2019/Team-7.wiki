@@ -267,7 +267,7 @@ FIG-ARDUINO CHIP[8]
 ## # LINKS:-
 
 1.INFORMATION ABOUT CYLINDRICAL ROBOT-THE LINK USED IS(https://www.instructables.com/id/Drawing-Robot/)
-2.ASTEPPER MOTOR-THE LINK USED IS(https://en.wikipedia.org/wiki/Stepper_motor)
+2.STEPPER MOTOR-THE LINK USED IS(https://en.wikipedia.org/wiki/Stepper_motor)
 * STEPPER MOTOR WORKING PRINCIPLE-THE LINK USED(https://embedjournal.com/stepper-motors-introduction-and-working-principle/)
 * STEPPER MOTOR MECHANISM-THE LINK USED(https://www.elprocus.com/stepper-motor-types-advantages-applications/)
 3. BREAD BOARD-THE LINK USED(https://en.wikipedia.org/wiki/Breadboard)
