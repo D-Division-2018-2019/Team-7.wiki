@@ -269,7 +269,14 @@ FIG-ARDUINO CHIP[8]
  twitter message-and turn it into an output-activating a motor, turning on an LED,public
  
  sheet something online     
-                 
+ 
+
+#EGG BOT
+![EGG BOT](http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)
+FIG EGG BOT[9]
+As the name implies,the egg bot canre-create a graphic image
+
+                
 
 ## # LINKS:-
 
