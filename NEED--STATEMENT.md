@@ -9,7 +9,7 @@
 
 
 
- Objectives:
+ ### Objectives:
 
  1.machine should be safe to use.
                 
@@ -19,6 +19,7 @@
 
  4.Portability.
 
+### PCC CHART
   
 
 |Objectives        |safety  |portability  |smaller in size |designing patterns  |total 
@@ -29,7 +30,7 @@
 |designing pattern |  0     |  0          | 0              |   *******          | 0     
             
 
-Rank wise order of objectives:
+### Rank wise order of objectives:
 
 
  1. Safety
@@ -41,9 +42,9 @@ Rank wise order of objectives:
  4. Design pattern
 
 
- Problem definition:
+ ## Problem definition:
 
- Version 1.1:
+ ### Version 1.1:
 
 
 
@@ -57,7 +58,7 @@ Rank wise order of objectives:
                     
 
   
-constraints:
+## constraints:
 
 1.size of the object - length=20cm ,diameter-6cm.
 
@@ -74,7 +75,7 @@ constraints:
                 
 ## Problem defination:
 
-   Version 1.2:
+### Version 1.2:
                   
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
@@ -90,7 +91,7 @@ markers,it should work for minimum 3hrs/day, and the machine should be small as 
                     
                    
 
-# Functions;
+## Functions;
 
 1. It should be able to make computerised designs .
 
@@ -101,10 +102,10 @@ markers,it should work for minimum 3hrs/day, and the machine should be small as 
 4.it should be able to indicate the process.
 
 
-# Problem Defination:
+## Problem Defination:
 
 
- version 1.3:
+### version 1.3:
 
 
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
