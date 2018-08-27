@@ -14,13 +14,13 @@ of time consuming and also a lot of damage in resource .
 
 ## PROBLEM SOLUTION:-
 
-So due to the above problem faced by the people.Here is a solution which we are preparing a cylindrical 
+So due to the above problem faced by the people.Here is a solution which we are preparing a 
 
-drawing robot where the user can design a pattern which ever he likes in a computer , and the inputs from 
+cylindrical drawing robot where the user can design a pattern which ever he likes in a computer , 
 
-the computer are taken by the device which will print on the source(cylindrical objects) placed in it . 
+and the inputs from the computer are taken by the device which will print on the source(cylindrical 
 
-It will also results in a saving of resource , time , etc.  
+objects) placed in it . It will also results in a saving of resource , time , etc.  
 
 
 
@@ -148,6 +148,8 @@ coupled to a sensor for position feedback.Servo motors are used in application s
 
 robotics,CNC machinery or automated manufacture
 
+
+
  ##  WORKING PRINCIPLES OF SERVO MOTORS:-
 
  This error signals acts as the input for motor  and motor starts rotating .Now motor
@@ -156,11 +158,14 @@ robotics,CNC machinery or automated manufacture
  
  it will generate a signal. So as the potentiometers angular position changes,its
  
- output feedback signal changes
+ output feedback signal changes.
+
+
 
  ![SERVO MOTOR](https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)
 
  FIG-SERVO MOTOR [6]
+
 
 ##  MECHANISM OF SERVO MOTOR:-
 
@@ -252,6 +257,8 @@ firmware
     
  ![ARDUINO IDE](https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)
 FIG-ARDUINO CHIP[8]
+
+
                                                                                          
  ##  HOW DOES ARDUINO WORK-
                                 
