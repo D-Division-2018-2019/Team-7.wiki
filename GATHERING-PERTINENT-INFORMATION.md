@@ -1,4 +1,8 @@
 # GATHERING PERTINENT INFORMATION 
+## # # PROBLEM DEFINITION:-
+
+The cylindrical objects were made by handmade machines and due to this there was a lot of time used to get wasted the people life will be difficult to draw the designs through hand and there were many problems faced like there may be some mistakes may happen and the people to prepare it will take a week or more than 3 to 5 days so due to this people may face many problems like this and the people face more difficulty in drawing the design in glass it used to take more time to prepare a single design
+
 
  ##  Information :
 
