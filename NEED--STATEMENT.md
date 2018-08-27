@@ -1,5 +1,3 @@
-# Gathering pertinent information
-
 #_ CYLINDRICAL DRAWING ROBOT_
 
 ## Need statement
@@ -21,11 +19,13 @@
 
   
 
-             |Objectives|safety|portability|timing|designing designs|
-             |----------|------|-----------|------|-----------------|
-             |safety    |      |           |      |                 |
-             |
-             
+             |Objectives        |safety|portability|timing|designing patterns|
+             |------------------|------|-----------|------|------------------|
+             |safety            | **** |           |      |                  |
+             |portability       |      | *****     |      |                  |
+             |timing            |      |           | *****|                  |
+             |designing pattern |      |           |      |   *******        |
+             -----------------------------------------------------------------
 
  Problem definition:
 
