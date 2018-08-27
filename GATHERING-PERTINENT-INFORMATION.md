@@ -1,16 +1,35 @@
 # GATHERING PERTINENT INFORMATION 
 
+# _ CYLINDRICAL DRAWING ROBOT_
+
  ##  Information :
 
                   This is the machine which can make varieties of designs on cylindrical objects like glasses , flower 
                    
-                  vase, bottles,etc. The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
+                  vase, bottles,etc. 
+                            
+                  The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
 
                   holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,drilling 
     
                   machine,softwares like-arduino IDE,matlab with arduino,
+# STEPPER MOTOR
+   
 
 ![stepper motor](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) 
+FIG : STEPPER MOTOR[1]
+
+
+_INFORMATION ABOUT STEPPER MOTOR_:- 
+                     
+                  A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
+         
+                  a number of equal steps.The motors position can then be commanded to move and hold at one of these steps 
+ 
+                  without any position sensor for feedback (an open-loop controller)'as long as the motor is carefully 
+
+                  sized to the application in respect to torque and speed.
+
 
   _WORKING PRINCIPLE OF STEPPER MOTOR_:-
 
@@ -21,19 +40,6 @@
 
                   positive and negative leads of the power supply the motor moves in steps according to this sequence.              
                    
-                  
-
-           
-_IMFORMATION ABOUT STEPPER MOTOR_:- 
-                     
-                  A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
-         
-                  a number of equal steps.The motors position can then be commanded to move and hold at one of these steps 
- 
-                  without any position sensor for feedback (an open-loop controller)'as long as the motor is carefully 
-
-                  sized to the application in respect to torque and speed.
-
 
 MECHANISM OF STEPPER MOTOR:-
 
