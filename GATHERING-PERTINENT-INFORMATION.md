@@ -230,9 +230,12 @@ FIG-ARDUINO CHIP[7]
 FIG-ARDUINO CHIP[8]
                                                                                          
           HOW DOES A ARDUINO WORK-
-                                 Arduino is an open-source electronics platform based on easy to use hardware and software 
-                                 Arduino boards are able to read inputs-light on a sensor, a finger on a button,or a 
-                                 twitter message-and turn it into an output-activating a motor, turning on an LED,public 
+                                 Arduino is an open-source electronics platform based on easy to use hardware and software
+ 
+                                 Arduino boards are able to read inputs-light on a sensor, a finger on a button,or a
+ 
+                                 twitter message-and turn it into an output-activating a motor, turning on an LED,public
+ 
                                  sheet something online     
                  
                    
