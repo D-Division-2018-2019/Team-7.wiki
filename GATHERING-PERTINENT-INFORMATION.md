@@ -2,9 +2,9 @@
 
  ##  Information :
 
-                  This is the machine which can make varieties of designs on cylindrical objects like glasses , flower 
-                   
-                  vase, bottles,etc. 
+                  This is the machine which can make varieties of designs on cylindrical objects like glasses ,
+
+                  flower  vase, bottles,etc. 
                       
                   The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
 
@@ -12,15 +12,15 @@
     
                   machine,softwares like-arduino IDE,matlab with arduino,
 
+# STEPPER MOTOR
+
 ![stepper motor](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) 
 
-FIG-STEPPER MOTOR 
+FIG-STEPPER MOTOR[1]
 
- 
-                                               #  STEPPER MOTOR
 
            
-_## # INFORMATION ABOUT STEPPER MOTOR_:- 
+##  INFORMATION ABOUT STEPPER MOTOR:- 
                      
                   A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
          
@@ -30,7 +30,7 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
 
                   sized to the application in respect to torque and speed.
 
- # ## _WORKING PRINCIPLE OF STEPPER MOTOR_:-
+ ## WORKING PRINCIPLE OF STEPPER MOTOR:-
 
                   Stepper motor is a speacially designed DC motor that can be 
                 
@@ -39,9 +39,9 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
                   positive and negative leads of the power supply the motor moves in steps according to this sequence.              
         
 ![stepper motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u)           
+FIG-STEPPER MOTOR[2]
 
-
-###  MECHANISM OF STEPPER MOTOR:-
+##  MECHANISM OF STEPPER MOTOR:-
 
                    A 'stepper motor' is an electromechanical device. It converts electrical power into mechanical power.
 
@@ -51,27 +51,13 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
 
 
                                                  
-                                                #  BREAD BOARD:-
+ # BREAD BOARD                                          
 
 ![bread board](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png) 
 
+FIG-BREAD BOARD[3]
 
-
-# ## WORKING PRINCIPLE OF BREAD BOARD:-
-
-                   'Bread board' is a great tool to design and test your circuits. You do not need to solder wires and 
-
-                    components to make a circuit while using a bread board. It is easier to mount components and refuse 
-  
-                    them.Since,components are not soldered you can change your circuit design at any point without any 
-           
-                    hassle.
-
-
-![bread board](https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)
-
-
-## # _INFORMATION ABOUT BREAD BOARD_:-
+## INFORMATION ABOUT BREAD BOARD:-
 
 
                     A 'BREAD BOARD' is a construction base for prototyping of electonics. Originally it was literally a 
@@ -95,6 +81,20 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
                     units(cpu's).
 
 
+##  WORKING PRINCIPLE OF BREAD BOARD:-
+
+                   'Bread board' is a great tool to design and test your circuits. You do not need to solder wires and 
+
+                    components to make a circuit while using a bread board. It is easier to mount components and refuse 
+  
+                    them.Since,components are not soldered you can change your circuit design at any point without any 
+           
+                    hassle.
+
+
+![bread board](https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)
+FIG-BREAD BOARD[4]
+
 
  ## MECHANISM OF BREAD BOARD:-
                     In electronics,protyping is required'which can be done using the soldering procedure.But it is not 
@@ -108,14 +108,13 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
                     melting or using filler metal which is having a low melting point compared to adjoining metals.
 
                     
+# SERVO MOTOR
+
 ![servo motor](https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)                   
-
-                                       
-                                                  
-                                                #  STEPPER MOTOR
+FIG-SERVO MOTOR[5]                                              
 
 
-##  ## INFORMATION ABOUT SERVO MOTOR:-
+##  INFORMATION ABOUT SERVO MOTOR:-
 
                                 A servo motor is a rotary actuator or linear actuator that allows for precise control of
  
@@ -125,7 +124,7 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
 
                                robotics,CNC machinery or automated manufacture
 
- ## WORKING PRINCIPLES OF SERVO MOTORS:-
+ ##  WORKING PRINCIPLES OF SERVO MOTORS:-
 
                                      This error signals acts as the input for motor  and motor starts rotating .Now motor
  
@@ -135,7 +134,11 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
  
                                      output feedback signal changes
 
-## ## MECHANISM OF SERVO MOTOR:-
+ ![SERVO MOTOR](https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)
+
+ FIG-SERVO MOTOR [6]
+
+##  MECHANISM OF SERVO MOTOR:-
 
                            A servo motor is a close-loop servo mechanism that uses position feedback to control its motion
  
@@ -170,10 +173,13 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
                             and more precisely,with less overshooting.        
            
 
+# ARDUINO CHIP
+
 ![arduino ide](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)
+FIG-ARDUINO CHIP[7]
    
                                         
- INFORMATION ABOUT ARDUINO CHIP:-
+##  INFORMATION ABOUT ARDUINO CHIP:-
 
                                   It consists of both a physical programmable circuit board(often referred to as 
 
@@ -183,7 +189,7 @@ _## # INFORMATION ABOUT STEPPER MOTOR_:-
 
                                   board 
 
-HOW TO PROGRAM A ARDUINO IDE:-
+## HOW TO PROGRAM A ARDUINO IDE:-
 
                                  THE ARDUINO INTEGRATED DEVELOPMENT ENVIRONMENT(IDE) is a cross-platform application (for
  
@@ -220,7 +226,9 @@ HOW TO PROGRAM A ARDUINO IDE:-
                                   firmware    
        
     
-                                                                  
+ ![ARDUINO IDE](https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)
+FIG-ARDUINO CHIP[8]
+                                                                                         
                                      
                  
                    
