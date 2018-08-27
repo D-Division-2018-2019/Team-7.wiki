@@ -22,8 +22,10 @@
   
 
              |Objectives|safety|portability|timing|designing designs|
-              ----------|------|-----------|------|-----------------
-              
+             |----------|------|-----------|------|-----------------|
+             |safety    |      |           |      |                 |
+             |
+             
 
  Problem definition:
 
