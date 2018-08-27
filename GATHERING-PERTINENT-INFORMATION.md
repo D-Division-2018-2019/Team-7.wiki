@@ -267,7 +267,7 @@ FIG-ARDUINO CHIP[8]
 ## # LINKS:-
 
 1.INFORMATION ABOUT CYLINDRICAL ROBOT-THE LINK USED IS(https://www.instructables.com/id/Drawing-Robot/)
-2.STEPPER MOTOR-THE LINK USED IS(https://en.wikipedia.org/wiki/Stepper_motor)
+2.ASTEPPER MOTOR-THE LINK USED IS(https://en.wikipedia.org/wiki/Stepper_motor)
 * STEPPER MOTOR WORKING PRINCIPLE-THE LINK USED(https://embedjournal.com/stepper-motors-introduction-and-working-principle/)
 * STEPPER MOTOR MECHANISM-THE LINK USED(https://www.elprocus.com/stepper-motor-types-advantages-applications/)
 3. BREAD BOARD-THE LINK USED(https://en.wikipedia.org/wiki/Breadboard)
@@ -276,6 +276,19 @@ FIG-ARDUINO CHIP[8]
 4. SERVO MOTOR-THE LINK USED(https://en.wikipedia.org/wiki/Servomotor)
 * SERVO MOTOR WORKING PRINCIPLE-THE LINK USED(https://circuitdigest.com/article/servo-motor-basics)
 * SERVO MOTOR MECHANISM-THE LINK USED(https://en.wikipedia.org/wiki/Servomechanism)
-5. 
-                   
+5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-arduino)
+* ARDUINO IDE WORKING PRINCIPLE-THE LINK USED(https://en.wikipedia.org/wiki/Arduino#IDE)
+* ARDUINO IDE MECHANISM-THE LINK USED(
+
+
+# THE PHOTOS LINKS:-
+
+1. STEPPER MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) 
+* STEPPER MOTOR DIAGRAM-THE LINK USED(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u )
+2. BREAD BOARD-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png)
+* BREAD BOARD DIAGRAM-THE LINK USED(https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)
+3. SERVO MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)
+* SERVO MOTOR DIAGRAM-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)
+4. ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)
+* ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)                
                   
