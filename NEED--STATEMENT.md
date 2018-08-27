@@ -18,17 +18,13 @@
 
   
 
-             |Objectives        |safety|portability|timing|designing patterns| total|
-             |------------------|------|-----------|------|------------------|------|
-             |                  |      |           |      |                  |      |
-             |safety            | **** |  1        | 1    |        1         | 3    |
-             |                  |      |           |      |                  |      |
-             |portability       |  0   | *****     | 0    |        1         | 1    |
-             |                  |      |           |      |                  |      | 
-             |timing            |  0   |  1        | *****|        1         | 2    |
-             |                  |      |           |      |                  |      |
-             |designing pattern |  0   |  0        | 0    |   *******        | 0    |
-             ------------------------------------------------------------------------
+             |Objectives        |safety  |portability  |timing |designing patterns  |total 
+             |------------------|--------|-------------|-------|--------------------|-------      
+             |safety            | ****   |  1          |  1    |        1           |  3    
+             |portability       |  0     | *****       | 0     |        1           | 1            
+             |timing            |  0     |  1          | ***** |        1           | 2           
+             |designing pattern |  0     |  0          | 0     |   *******          | 0     
+            
 
      Rank wise order of objectives:
 
