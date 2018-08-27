@@ -1,35 +1,16 @@
 # GATHERING PERTINENT INFORMATION 
 
-# _ CYLINDRICAL DRAWING ROBOT_
-
  ##  Information :
 
                   This is the machine which can make varieties of designs on cylindrical objects like glasses , flower 
                    
-                  vase, bottles,etc. 
-                            
-                  The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
+                  vase, bottles,etc. The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen 
 
                   holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,drilling 
     
                   machine,softwares like-arduino IDE,matlab with arduino,
-# STEPPER MOTOR
-   
 
 ![stepper motor](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) 
-FIG : STEPPER MOTOR[1]
-
-
-_INFORMATION ABOUT STEPPER MOTOR_:- 
-                     
-                  A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
-         
-                  a number of equal steps.The motors position can then be commanded to move and hold at one of these steps 
- 
-                  without any position sensor for feedback (an open-loop controller)'as long as the motor is carefully 
-
-                  sized to the application in respect to torque and speed.
-
 
   _WORKING PRINCIPLE OF STEPPER MOTOR_:-
 
@@ -40,6 +21,19 @@ _INFORMATION ABOUT STEPPER MOTOR_:-
 
                   positive and negative leads of the power supply the motor moves in steps according to this sequence.              
                    
+                  
+
+           
+_IMFORMATION ABOUT STEPPER MOTOR_:- 
+                     
+                  A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
+         
+                  a number of equal steps.The motors position can then be commanded to move and hold at one of these steps 
+ 
+                  without any position sensor for feedback (an open-loop controller)'as long as the motor is carefully 
+
+                  sized to the application in respect to torque and speed.
+
 
 MECHANISM OF STEPPER MOTOR:-
 
@@ -103,42 +97,65 @@ MECHANISM OF BREAD BOARD:-
 
 INFORMATION ABOUT SERVO MOTOR:-
 
-                                A servo motor is a rotary actuator or linear actuator that allows for precise control of 
-                               angular or linear position ,velocity and acceleration.It consists of a suitable motor 
+                                A servo motor is a rotary actuator or linear actuator that allows for precise control of
+ 
+                               angular or linear position ,velocity and acceleration.It consists of a suitable motor
+ 
                                coupled to a sensor for position feedback.Servo motors are used in application such as
+
                                robotics,CNC machinery or automated manufacture
 
 WORKING PRINCIPLES OF SERVO MOTORS:-
 
-                                     This error signals acts as the input for motor  and motor starts rotating .Now motor 
-                                    shaft is connected with potentiometer as the motor rotates so the potentiometer and 
-                                    it will generate a signal. So as the potentiometers angular position changes,its 
+                                     This error signals acts as the input for motor  and motor starts rotating .Now motor
+ 
+                                    shaft is connected with potentiometer as the motor rotates so the potentiometer and
+ 
+                                    it will generate a signal. So as the potentiometers angular position changes,its
+ 
                                      output feedback signal changes
 
 MECHANISM OF SERVO MOTOR:-
 
-                           A servo motor is a close-loop servo mechanism that uses position feedback to control its motion 
+                           A servo motor is a close-loop servo mechanism that uses position feedback to control its motion
+ 
                            and final position.The input to its control its signal(either analogue or digital)representing 
+
                            the position commanded for the output shaft.The motor is paired with some type of encoder
+
                            to provide position and speed feedback.In the simplest case, only the position is measured.The
+
                            measured position of the ouput is compared to the command position, the external input to the 
+
                            controller.If the output position differs from that required,an error signal is generated which
+
                            then causes the motor to rotate in either direction ,as needed to bring the output shaft to the
-                           appropriate position.As he position approach,the error signal reduces to zero and the motor 
-                           stops.The very simplest servomotors use position-only sensing via a potentiometer and bang-bang 
-                            control of their motor, the motor always rotates at full speed (or is stopped).This type of 
-                             servomotor is not widely used in industrial motion control but it forms the basis of the 
+
+                           appropriate position.As he position approach,the error signal reduces to zero and the motor
+ 
+                           stops.The very simplest servomotors use position-only sensing via a potentiometer and bang-bang
+ 
+                            control of their motor, the motor always rotates at full speed (or is stopped).This type of
+ 
+                             servomotor is not widely used in industrial motion control but it forms the basis of the
+ 
                             simple and cheap servos used for radio-controlled models.More sophisticated servomotors use
-                            optical rotary encoders to measure the speed of the output shaft and a variable-speed drive 
+
+                            optical rotary encoders to measure the speed of the output shaft and a variable-speed drive
+ 
                             to control the motor speed.Both of these enhancements,usually in combination with a PID 
-                            control algorithm, allow the servomotor to be brought to its commanded position more quickly 
+
+                            control algorithm, allow the servomotor to be brought to its commanded position more quickly
+ 
                             and more precisely,with less overshooting.        
            
 
 ![solidering wire](https://upload.wikimedia.org/wikipedia/commons/3/3d/60-40_Solder.jpg)
    
                                         
- INFORMATION ABOUT SOLDERING:-                            
+ INFORMATION ABOUT ARDUINO CHIP:-
+
+                                  Arduino chip                             
     
                                   
                                      
