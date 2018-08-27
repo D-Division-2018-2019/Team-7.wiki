@@ -153,11 +153,42 @@ MECHANISM OF SERVO MOTOR:-
 ![solidering wire](https://upload.wikimedia.org/wikipedia/commons/3/3d/60-40_Solder.jpg)
    
                                         
- INFORMATION ABOUT ARDUINO CHIP:-
+ INFORMATION ABOUT ARDUINO IDE:-
 
-                                  Arduino chip                             
-    
+                                  Arduino consists of both a physical programmable circuit board (often reffered to as a 
+
+                                  microcontroller ) and a picece of software or IDE (INTERGATED DEVELOPMENT ENVIRONMENT)
+
+                                  that runs on your computer used to write and upload computer code to the physical board.
+                                                                
+  HOW TO PROGRAM A ARDUINO IDE:-
+
+                                 The arduino intergrated development environment(IDE) is a cross platform application
+ 
+                                  (windows,macOS,linux) that is written in the programming language JAVA.it originates
+ 
+                                 from the IDE from the languages PROCESSING and WIRING. It includes a code editor with the
+ 
+                                 features such as text cutting and pasting ,searching and replacing text,automatic
+ 
+                                 indenting ,BRACE MATCHING and syntax highlighting and provides simple ## one click 
+
+                                 mechanism to compile and upload programs to an Arduino board. It also contains message 
+
+                                 area, a text console,a toolbar with buttons for common functions and a hierarchy of 
+
+                                 operation menus. the source code for IDE is released under the GNU GENERAL PUBLIC LICENCE 
+
+                                 version2   
                                   
+                                 The Arduino IDE supports the languages C and C++ using special rules of code structuring. 
+                                 the Arduino IDE supplies a SOFTWARE LIABARY from the wiring project, which provides many 
+                                 common input and output procedures.User written code only requires two basic functions,
+                                 for starting the sketch and the main program loop, that are complied and linked with a
+                                 program stub main() into an executable CYCLIC EXECUTIVE program with the GNC 
+                                 TOOLCHAIN,asloincludes with the IDE distribution.The arduino IDE employs the program 
+                                 avrdude to convert the executable code into a text file in hexadecimal encoding that is
+                                 loaded into the Arduino board by a loader program in the board's frimware. 
                                      
                  
                    
