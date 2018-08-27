@@ -1,34 +1,38 @@
 # GATHERING PERTINENT INFORMATION:
 ##  PROBLEM DEFINITION:-
 
-As the today's world is moving rapidly towards the automation and robotic there is a need for many machines which 
+As the today's world is moving rapidly towards the automation and robotic there is a need for a 
 
-could carry out the functions . Here is a similar kind of problem where today mainly in country like India to make  the 
+machines which could carry out the functions . Here is a similar kind of problem where today mainly 
 
-designs on cylindrical(curved) surfaces like bottles , glasses , flower vase ,etc is difficult.Mainly in some states 
+in country like India to make  the designs on cylindrical(curved) surfaces like bottles , glasses ,
 
-it is made by hands , which may also result in lot of time consuming and also a lot of damage in resource . 
+flower vase ,etc is difficult. Mainly in some states it is made by hands , which may also result in lot 
+
+of time consuming and also a lot of damage in resource . 
  
 
 ## PROBLEM SOLUTION:-
 
-So due to the above problem faced by the people.Here is a solution which we are preparing a cylindrical drawing robot 
+So due to the above problem faced by the people.Here is a solution which we are preparing a cylindrical 
 
-where the user can design a pattern which ever he likes in a computer , and the inputs from the computer are taken
+drawing robot where the user can design a pattern which ever he likes in a computer , and the inputs from 
 
-by the device which will print on the source(cylindrical objects) placed in it . It will also results in a saving of 
+the computer are taken by the device which will print on the source(cylindrical objects) placed in it . 
 
-resource , time , etc.  
+It will also results in a saving of resource , time , etc.  
 
 
 
  ##  Information
 
-This is the machine which can make varieties of designs on cylindrical objects like glasses ,flower  vase, bottles,etc. 
-                      
-The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen holder,PCB or bread board,power 
+This is the machine which can make varieties of designs on cylindrical objects like glasses ,flower  vase, 
 
-supply,servo motors,soldering wire,screw driver,drilling machine,softwares like-arduino IDE,matlab with arduino,
+bottles,etc.The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen holder,
+
+PCB or bread board,power supply,servo motors,soldering wire,screw driver,drilling machine,softwares like-
+
+arduino IDE,matlab with arduino,
 
 # STEPPER MOTOR
 
