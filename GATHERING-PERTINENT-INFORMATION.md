@@ -274,7 +274,10 @@ FIG-ARDUINO CHIP[8]
 #EGG BOT
 ![EGG BOT](http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)
 FIG EGG BOT[9]
-As the name implies,the egg bot canre-create a graphic image
+
+
+As the name implies,the egg bot canre-create a graphic image,drawing or photographon an eastr egg.Y ou can create egg resembling the family members and have fun seaparating"good eggs"from the bad eggs.other holiday uses include decorating chrimas ornaments and etching mini pumpkins .advanced users can put designs on wine glassesvsubstituting an engraving tool for pen,you can create designs in hard objects designs .you
+ may use  just any round or egg shape object betwween 1.25"  and 4.25"in dialeter 
 
                 
 
