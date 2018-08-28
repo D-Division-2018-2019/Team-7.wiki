@@ -96,9 +96,9 @@ automatically, should be safe to use, it should finish designing as early as pos
 
 be portable, it should design the given pattern. The size of the object given is 20 cm in length, 
 
-6 cm in diameter, the budget of the machine should not exceed Rs.4000, it should make designs with 
+6 cm in diameter, the budget of the machine should not exceed Rs.4000, it should make designs 
 
-markers,it should work continuously  for 3 hours, and the machine should be small as possible. 
+with markers,it should work continuously  for 3 hours, and the machine should be small as possible. 
                     
                    
 
