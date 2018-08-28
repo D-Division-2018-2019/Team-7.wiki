@@ -36,7 +36,7 @@ flower vase, bottles,etc.The components used are -stepper motor, cylindrical obj
 
 nut and bolts,pen holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,
 
-drilling machine,software like-arduino IDE,mathlab with arduino.
+drilling machine,software like-arduino IDE,matlab with arduino.
 
 
 # STEPPER MOTOR:
@@ -135,9 +135,9 @@ FIG-BREAD BOARD[4]
  ## MECHANISM OF BREAD BOARD:-
 
 
-In electronics,protoyping is required'which can be done using the soldering procedure.But it is not 
+In electronics,prototyping is required'which can be done using the soldering procedure.But it is not 
 
-economical, not reusableand causes loss of electrical and electronics components.Prototyping can 
+economical, not reusable and causes loss of electrical and electronics components.Prototyping can 
 
 be defined as creating a sample of a product or circuit for testing,analyzing which is used for 
 
@@ -195,7 +195,7 @@ the position commanded for the output shaft.The motor is paired with some type o
 
 to provide position and speed feedback.In the simplest case, only the position is measured.The
 
-measured position of the ouput is compared to the command position, the external input to the 
+measured position of the output is compared to the command position, the external input to the 
 
 controller.If the output position differs from that required,an error signal is generated which
 
@@ -245,9 +245,9 @@ board.
 
 THE ARDUINO INTEGRATED DEVELOPMENT ENVIRONMENT(IDE) is a cross-platform application (for
  
-windows, macOS,linux) that is written in the programming language JAVA.It originated from
+windows, macos,linux) that is written in the programming language JAVA.It originated from
  
-the IDE for the languages PROCESSING and WIRRING. It includes code editor with features
+the IDE for the languages PROCESSING and WIRING. It includes code editor with features
  
 such as text cutting and pasting ,searching and replacing text ,automatic indenting,
  
@@ -263,15 +263,15 @@ The Arduino IDE supports the languages C and C++ using special rules of code
 
 structuring.The Arduino IDE supplies a software liabary from the wiring project,which 
 
-provides many common input and output procedures.User-written code only reqires two 
+provides many common input and output procedures.User-written code only requires two 
 
-basic functions,for starting the sktech and the main program loop,that are complied and
+basic functions,for starting the sketch and the main program loop,that are complied and
  
 linked with a program stub main() into an executable cyclic executive program with the 
 
-GNC TOOLCHAIN aslo included with the IDE distribution.The Arduino IDE employs the 
+GNC TOOL CHAIN also included with the IDE distribution.The Arduino IDE employs the 
 
-program avrdude to convert the executable code into a text file in hexadecimal 
+program arduino to convert the executable code into a text file in hexadecimal 
 
 encoding that is loaded into the Arduino board by a loader program in the board's
  
@@ -338,7 +338,7 @@ objects designs .you may use  just any round or egg shape object between 1.25"  
 |SL.NO|COMPONENTS|ESTIMATED COST (RS)|
 |-----|----------|-------------------|
 |1.|STEPPER MOTOR|550|
-|2.|BREAD BORD|450|
+|2.|BREAD BOARD|450|
 |3.|SERVO MOTOR|325|
 |4.|AURDUINO UNO|480|
 |5.|CIRCUIT BOARD|450|
