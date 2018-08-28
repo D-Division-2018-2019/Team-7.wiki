@@ -312,9 +312,17 @@ m)5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-a
 
 to gain knowledge about our upcoming model which can easily design on cylindrical tube.
 
-2. https://www.youtube.com/watch?v=YQHHWhKTq0Q
+2. LATHE MACHINE OPERATION:-BY MmmutGorakhpur :-published onAug 26 2015 :-
 
-3. https://www.youtube.com/watch?v=ZryHyVCNroU
+https://www.youtube.com/watch?v=XXpOwsD0fWM :- this vedio provides us the knoeledge of loading and unloading of 
+
+Cylindrical tubes and Marker.
+
+3. FLEXO PRINTING MACHINE:- By Eric meng:-Published on nov 24 2014 :-
+
+ https://www.youtube.com/watch?v=oghks2rv_Ik:- Tihs vedio provides us the informaton about rotating the shft or the 
+
+Cylindrical tube:-
 
 4. https://www.instructables.com/id/DIY-Arduino-controlled-Egg-Bot/
                                    
