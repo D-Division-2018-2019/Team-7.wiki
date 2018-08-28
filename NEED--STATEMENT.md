@@ -24,24 +24,26 @@
 
  1.machine should be safe to use.
                 
- 2.Ability to design on cylindrical surfaces.
+ 2.Able to design on cylindrical surfaces.
 
- 3.Timing of drawing the design.
+ 3.machine should be as small as possible
 
  4.Portability.
+
+ 5.Size of the cylindrical tube is 20 cm in height and 6 cm in diameter
 
 ### PCC CHART
   
 
-|Objectives        |safety  |portability  |smaller in size |designing patterns  |total 
+|Objectives        |safety  |portability  |smaller in size |time of preparation  |total 
 |------------------|--------|-------------|----------------|--------------------|-------      
 |safety            | ****   |  1          |  1             |        1           |  3    
 |portability       |  0     | *****       | 0              |        1           | 1            
 |smaller in size   |  0     |  1          | *****          |        1           | 2           
-|designing pattern |  0     |  0          | 0              |   *******          | 0     
+|time of preparation|  0     |  0          | 0              |   *******          | 0     
             
 
-### Rank wise order of objectives:
+# PRIORITISED  OBJECTS
 
 
  1. Safety
@@ -50,7 +52,7 @@
 
  3. portability
 
- 4. Design pattern
+ 4. as small as possible
 
 
  ## Problem definition:
@@ -61,52 +63,48 @@
 
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
- on cylindrical objects like flower vase , bottle,glass,etc". It should make the designs automatically,
+ on a cylindrical tube which is 20 cm in height and diameter is 6 cm ". It should make the designs automatically,
                      
- should be safe to use, it should finish designing in given time, it should be portable to use,
+ should be safe to use, it should finish the designing as early as possible, it should be portable to use,
 
- it should design the given pattern.
-                    
+ it should design the given pattern. 
+             
 
   
 ## constraints:
 
-1.size of the object - length=20 cm ,diameter-6 cm.
+1.budget - upto  RS.4000.
 
-2.budget - upto  RS.4000.
-
-3.machine should be portable.
+2.machine should be portable.
                   
-4.design should be made with markers.
+3.design should be made with markers.
 
-5.working capacity - minimum 3 hrs per day
+4.working capacity - minimum 3 hrs per day
 
-6.machine should be small as possible
 
-                
 ## Problem definition:
 
 ### Version 1.2:
                   
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
-on cylindrical objects like flower vase , bottle,glass,etc". It should make the designs automatically,
+on a cylindrical tube which is 20 cm in height and diameter is 6 cm. It should make the designs automatically,
                      
-should be safe to use, it should finish designing in given time, it should be portable to use,
+should be safe to use, it should finish designing as early as possible, it should be portable to use,
 
 it should design the given pattern. The size of the object given is 20 cm in length, 6 cm in diameter,
 
 the budget of the machine should not exceed Rs.4000, it should make designs with 
 
-markers,it should work for minimum 3 hours/day, and the machine should be small as possible. 
+markers,it should work continuously  for 3 hours, and the machine should be small as possible. 
                     
                    
 
 ## Functions;
 
-1.It should be able to make computerised designs .
+1.Loading and unloading for cylindrical tube and marker
 
-2.able to move.
+2.It should access the designs from the computer
 
 3.it must be automatic.
 
