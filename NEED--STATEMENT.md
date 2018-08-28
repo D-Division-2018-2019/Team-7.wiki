@@ -108,9 +108,13 @@ continuously for 3 hours, and the machine should be small as possible.
 
 2.It should access the designs from the computer
 
-3.it must be automatic.
+3.It must be automatic.
 
-4.it should be able to indicate the process.
+4.It should be able to indicate the process.
+
+5.Movable holder for marker.
+
+6.Rotation of cylindrical tube.
 
 
 ## Problem definition:
