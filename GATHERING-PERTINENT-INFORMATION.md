@@ -1,42 +1,15 @@
 # GATHERING PERTINENT INFORMATION:
 
 ## CYLINDRICAL DRAWING ROBOT.
-
-##  PROBLEM DEFINITION:-
-
-As the today's world is moving rapidly towards the automation and robotic there is a need for a 
-
-machines which could carry out the functions . Here is a similar kind of problem where today mainly 
-
-in country like India to make  the designs on cylindrical(curved) surfaces like bottles , glasses ,
-
-flower vase ,etc is difficult. Mainly in some states it is made by hands , which may also result in lot 
-
-of time consuming and also a lot of damage in resource . 
- 
-
-## PROBLEM SOLUTION:-
-
-So due to the above problem faced by the people.Here is a solution which we are preparing a 
-
-cylindrical drawing robot where the user can design a pattern which ever he likes in a computer , 
-
-and the inputs from the computer are taken by the device which will print on the source(cylindrical 
-
-objects) placed in it . It will also results in a saving of resource , time , etc.  
+   
+##  Information:
 
 
+This is the machine which can make varieties of designs on cylindrical tube.The components used are-
 
- ##  Information:
+stepper motor, cylindrical objects, marker, nut and bolts,pen holder,PCB or bread board,power supply,
 
-
-This is the machine which can make varieties of designs on cylindrical objects like glasses ,
-
-flower vase, bottles,etc.The components used are -stepper motor, cylindrical objects, marker,
-
-nut and bolts,pen holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,
-
-drilling machine,software like-arduino IDE,matlab with arduino.
+servo motors,soldering wire,screw driver, drilling machine,software like-arduino IDE,matlab with arduino.
 
 
 # STEPPER MOTOR:
@@ -44,11 +17,9 @@ drilling machine,software like-arduino IDE,matlab with arduino.
 
 ![stepper motor](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) 
 
-FIG-STEPPER MOTOR[1]
+FIG.1.-STEPPER MOTOR[1]
 
 
-           
-##  INFORMATION ABOUT STEPPER MOTOR:- 
                      
 A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
          
@@ -59,9 +30,6 @@ these steps without any position sensor for feedback (an open-loop controller)'a
 motor is carefully sized to the application in respect to torque and speed.
 
 
- ## WORKING PRINCIPLE OF STEPPER MOTOR:-
-
-
 Stepper motor is a specially designed DC motor that can be driven by giving excitation 
 
 pulses to the phase vindings they cannot be driven by just connecting the positive and 
@@ -70,10 +38,7 @@ negative leads of the power supply the motor moves in steps according to this se
             
         
 ![stepper motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u)           
-FIG-STEPPER MOTOR[2]
-
-
-##  MECHANISM OF STEPPER MOTOR:-
+FIG.2.-STEPPER MOTOR[2]
 
 
 A 'stepper motor' is an electromechanical device. It converts electrical power into mechanical power.
@@ -89,10 +54,7 @@ motor is carefully sized to the application. Stepper motor's are similar to swit
 ![bread board](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png)
  
 
-FIG-BREAD BOARD[3]
-
-
-## INFORMATION ABOUT BREAD BOARD:-
+FIG.3.-BREAD BOARD[3]
 
 
 A 'BREAD BOARD' is a construction base for prototyping of electronics. Originally it was literally a 
@@ -116,9 +78,6 @@ easily be refused. A veriety of electronic systems maybe prototyped by using bre
 small analog and digital circuits to complete central processing units(cpu's).
 
 
-##  WORKING PRINCIPLE OF BREAD BOARD:-
-
-
 'Bread board' is a great tool to design and test your circuits. You do not need to solder wires and 
 
 components to make a circuit while using a bread board. It is easier to mount components and 
@@ -126,13 +85,6 @@ components to make a circuit while using a bread board. It is easier to mount co
 refuse them.Since,components are not soldered you can change your circuit design at any point 
 
 without any hassle.
-
-
-![bread board](https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)
-FIG-BREAD BOARD[4]
-
-
- ## MECHANISM OF BREAD BOARD:-
 
 
 In electronics,prototyping is required'which can be done using the soldering procedure.But it is not 
@@ -151,10 +103,9 @@ metals.
 # SERVO MOTOR
 
 ![servo motor](https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)                   
-FIG-SERVO MOTOR[5]                                              
+FIG.4.-SERVO MOTOR[5]                                              
 
 
-##  INFORMATION ABOUT SERVO MOTOR:-
 
 A servo motor is a rotary actuator or linear actuator that allows for precise control of
  
@@ -166,9 +117,6 @@ robotics,CNC machinery or automated manufacture
 
 
 
- ##  WORKING PRINCIPLES OF SERVO MOTORS:-
-
-
  This error signals acts as the input for motor  and motor starts rotating .Now motor
  
  shaft is connected with potentiometer as the motor rotates so the potentiometer and
@@ -177,14 +125,6 @@ robotics,CNC machinery or automated manufacture
  
  output feedback signal changes.
 
-
-
- ![SERVO MOTOR](https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)
-
- FIG-SERVO MOTOR [6]
-
-
-##  MECHANISM OF SERVO MOTOR:-
 
 
 A servo motor is a close-loop servo mechanism that uses position feedback to control its motion
@@ -220,10 +160,10 @@ control algorithm, allow the servomotor to be brought to its commanded position 
 and more precisely,with less overshooting.        
            
 
-# ARDUINO CHIP
+# ARDUINO DEVELOPMENT BOARD:
 
 ![arduino ide](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)
-FIG-ARDUINO CHIP[7]
+FIG.5.-ARDUINO CHIP[7]
    
                                         
 ##  INFORMATION ABOUT ARDUINO CHIP:-
@@ -237,10 +177,6 @@ microcontroller) and a piece of software, or IDE (INTEGRATED DEVELOPMENT
 ENVIRONMENT)that runs on your computer,used to write and upload code to the physical 
 
 board. 
-
-
-## HOW TO PROGRAM A ARDUINO IDE:-
-
 
 
 THE ARDUINO INTEGRATED DEVELOPMENT ENVIRONMENT(IDE) is a cross-platform application (for
@@ -277,14 +213,6 @@ encoding that is loaded into the Arduino board by a loader program in the board'
  
 firmware    
        
-    
- ![ARDUINO IDE](https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)
-FIG-ARDUINO CHIP[8]
-
-
-                                                                                         
- ##  HOW DOES ARDUINO WORK-
-
 
                                 
  Arduino is an open-source electronics platform based on easy to use hardware and software
@@ -298,11 +226,6 @@ FIG-ARDUINO CHIP[8]
 
 # EGG BOT
 
-
-![EGG BOT](http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)
-FIG EGG BOT[9]
-
-## INFORMATION:
 
 
 As the name implies,the egg bot can create a graphic image,drawing or photograph on an 
@@ -355,7 +278,7 @@ You may use  just any round or egg shape object between 1.25"  and 4.25"in diame
 
                 
 
-## # LINKS:-
+## REFERENCES :-
 
 1.INFORMATION ABOUT CYLINDRICAL ROBOT-THE LINK USED IS(https://www.instructables.com/id/Drawing-Robot/)
 
@@ -372,10 +295,6 @@ m)5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-a
 * ARDUINO IDE WORKING PRINCIPLE-THE LINK USED(https://en.wikipedia.org/wiki/Arduino#IDE)
 * ARDUINO IDE MECHANISM-THE LINK USED(https://www.arduino.cc/)
 6. EGG BOT-THE LINK USED(https://www.jameco.com/Jameco/workshop/productnews/egg-bot.html)
-
-
-# THE PHOTOS LINKS:-
-
 *  STEPPER MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) [1]
 * STEPPER MOTOR DIAGRAM-THE LINK USED(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u ) [2]
 *  BREAD BOARD-THE LINK USED
@@ -387,10 +306,11 @@ m)5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-a
 * ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png) [8]
 *EGG BOT-THE LINK USED(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg) [9]
 
+1. Egg bot working on a pool :Leighton Jones: published on June 14,2012:- 
 
-##  Videos link:
+ https://www.youtube.com/watch?v=YLS2vd2dFz0 : it shows all about how the egg bot works and also it helped
 
-1. https://www.youtube.com/watch?v=YLS2vd2dFz0 
+to gain knowledge about our upcoming model which can easily design on cylindrical tube.
 
 2. https://www.youtube.com/watch?v=YQHHWhKTq0Q
 
