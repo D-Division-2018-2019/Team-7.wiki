@@ -167,11 +167,7 @@ and more precisely,with less overshooting.
 ![arduino ide](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)
 FIG.5.-ARDUINO CHIP[7]
    
-                                        
-##  INFORMATION ABOUT ARDUINO CHIP:-
-
-
-
+                                       
 It consists of both a physical programmable circuit board(often referred to as 
 
 microcontroller) and a piece of software, or IDE (INTEGRATED DEVELOPMENT
