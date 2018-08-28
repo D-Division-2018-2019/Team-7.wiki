@@ -60,7 +60,7 @@
   
 ## constraints:
 
-1.size of the object - length=20cm ,diameter-6cm.
+1.size of the object - length=20 cm ,diameter-6 cm.
 
 2.budget - upto  RS.4000.
 
@@ -70,10 +70,10 @@
 
 5.working capacity - minimum 3 hrs per day
 
-6.machine should be small as posible
+6.machine should be small as possible
 
                 
-## Problem defination:
+## Problem definition:
 
 ### Version 1.2:
                   
@@ -85,9 +85,9 @@ should be safe to use, it should finish designing in given time, it should be po
 
 it should design the given pattern. The size of the object given is 20 cm in length, 6 cm in diameter,
 
-the budjet of the machine should not exceed Rs.4000, it should make designs with 
+the budget of the machine should not exceed Rs.4000, it should make designs with 
 
-markers,it should work for minimum 3hrs/day, and the machine should be small as possible. 
+markers,it should work for minimum 3 hours/day, and the machine should be small as possible. 
                     
                    
 
@@ -102,7 +102,7 @@ markers,it should work for minimum 3hrs/day, and the machine should be small as 
 4.it should be able to indicate the process.
 
 
-## Problem Defination:
+## Problem definition:
 
 
 ### version 1.3:
@@ -118,9 +118,9 @@ it should design the given pattern. The size of the object given is 20 cm in len
 
 the budget of the machine should not exceed Rs.4000,it should be portable,it should make designs 
 
-with markers,it should work continuesly for 3 hrs , and the machine should be small as possible.
+with markers,it should work continously for 3 hrs , and the machine should be small as possible.
 
-The machine should design the pattern which will take the input frrom the computer,
+The machine should design the pattern which will take the input from the computer,
 
 it must work automatically based on given orders, it should move automatically , 
 
