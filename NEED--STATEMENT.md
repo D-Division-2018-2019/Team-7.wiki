@@ -15,6 +15,7 @@
 |KINDS OF DESIGN|ANY COMPUTERISED DESIGNS|
 |THICKNESS OF TUBE SURFACE|0.5 MM|
 |AGE RESTRICTION|BELOW 12 YEAR|
+|power supply|ther should proper power supply|
 
 
 
