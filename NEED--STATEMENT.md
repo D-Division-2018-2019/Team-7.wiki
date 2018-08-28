@@ -30,17 +30,19 @@
 
  4.Portability.
 
+ 5.design should be made as early as possible.
+
 
 
 ### PCC CHART
   
 
-|Objectives        |safety  |portability  |smaller in size |time of preparation  |total 
-|------------------|--------|-------------|----------------|--------------------|-------      
-|safety            | ****   |  1          |  1             |        1           |  3    
-|portability       |  0     | *****       | 0              |        1           | 1            
-|smaller in size   |  0     |  1          | *****          |        1           | 2           
-|time of preparation|  0     |  0          | 0              |   *******          | 0     
+|Objectives        |safety  |portability  |size of the machine |time of preparation  |total 
+|------------------|--------|-------------|--------------------|---------------------|-------      
+|safety            | ****   |  1          |  1                 |        1           |  3    
+|portability       |  0     | *****       | 0                  |        1           | 1            
+|size of the object|  0     |  1          | *****              |        1           | 2           
+|time of preparation|  0     |  0          | 0                 |   *******          | 0     
             
 
 # PRIORITISED  OBJECTS
@@ -52,7 +54,7 @@
 
  3. portability
 
- 4. as small as possible
+ 4. machine should be as small as possible.
 
 
  ## Problem definition:
@@ -63,11 +65,11 @@
 
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
- on a cylindrical tube which is 20 cm in height and diameter is 6 cm ". It should make the 
+ on a cylindrical tube . It should make the designs automatically,it should be safe to use, it 
 
-designs automatically,it should be safe to use, it should finish the designing as early as possible, it 
+should finish the designing as early as possible, it should be portable to use, it should design 
 
-should be portable to use, it should design the given pattern. 
+the given pattern. 
              
 
   
@@ -90,15 +92,15 @@ should be portable to use, it should design the given pattern.
                   
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
-on a cylindrical tube which is 20 cm in height and diameter is 6 cm. It should make the designs 
+on a cylindrical tube . It should make the designs automatically, should be safe to use, it 
 
-automatically, should be safe to use, it should finish designing as early as possible, it should 
+should finish designing as early as possible, it should be portable, it should design the given 
 
-be portable, it should design the given pattern. The size of the object given is 20 cm in length, 
+pattern. The size of the object given is 20 cm in length, 6 cm in diameter, the budget of the 
 
-6 cm in diameter, the budget of the machine should not exceed Rs.4000, it should make designs 
+machine should not exceed Rs.4000, it should make designs with markers,it should work continuously 
 
-with markers,it should work continuously  for 3 hours, and the machine should be small as possible. 
+for 3 hours, and the machine should be small as possible. 
                     
                    
 
@@ -121,21 +123,19 @@ with markers,it should work continuously  for 3 hours, and the machine should be
 
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
-on cylindrical objects like flower vase , bottle,glass,etc". It should make the designs automatically,
-                     
-should be safe to use, it should finish designing in given time, it should be portable to use,
+on cylindrical tube. It should make the designs automatically, it should be safe to use, it should 
 
-it should design the given pattern. The size of the object given is 20 cm in length, 6 cm in diameter,
+finish designing in given time, it should be portable to use, it should design the given pattern.
 
-the budget of the machine should not exceed Rs.4000,it should be portable,it should make designs 
+The size of the object given is 20 cm in length, 6 cm in diameter, the budget of the machine should 
 
-with markers,it should work continuosly for 3 hrs , and the machine should be small as possible.
+not exceed Rs.4000,it should be portable,it should make designs with markers,it should work continuously 
 
-The machine should design the pattern which will take the input from the computer,
+for 3 hrs , and the machine should be small as possible.The machine should design the pattern which will 
 
-it must work automatically based on given orders, it should move automatically , 
+take the input from the computer, it must work automatically based on given orders, it should move 
 
-it must indicate the processes.
+automatically , it must indicate the processes.
                     
 
                     
