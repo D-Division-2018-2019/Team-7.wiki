@@ -36,7 +36,7 @@ flower vase, bottles,etc.The components used are -stepper motor, cylindrical obj
 
 nut and bolts,pen holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,
 
-drilling machine,softwares like-arduino IDE,matlab with arduino.
+drilling machine,software like-arduino IDE,mathlab with arduino.
 
 
 # STEPPER MOTOR:
@@ -62,7 +62,7 @@ motor is carefully sized to the application in respect to torque and speed.
  ## WORKING PRINCIPLE OF STEPPER MOTOR:-
 
 
-Stepper motor is a speacially designed DC motor that can be driven by giving excitation 
+Stepper motor is a specially designed DC motor that can be driven by giving excitation 
 
 pulses to the phase vindings they cannot be driven by just connecting the positive and 
 
@@ -84,7 +84,7 @@ motor is carefully sized to the application. Stepper motor's are similar to swit
 
 
                                                  
- # BREAD BOARD                                          
+# BREAD BOARD                                          
 
 ![bread board](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png)
  
@@ -95,9 +95,9 @@ FIG-BREAD BOARD[3]
 ## INFORMATION ABOUT BREAD BOARD:-
 
 
-A 'BREAD BOARD' is a construction base for prototyping of electonics. Originally it was literally a 
+A 'BREAD BOARD' is a construction base for prototyping of electronics. Originally it was literally a 
 
-a bread board, a poished piece of wood used for slicing bread. In the 1970's the solderness bread 
+a bread board, a polished piece of wood used for slicing bread. In the 1970's the solderness bread 
 
 board (a.k.a, plugboard,a terminal array board) became available and nowadays the term 
 
@@ -135,7 +135,7 @@ FIG-BREAD BOARD[4]
  ## MECHANISM OF BREAD BOARD:-
 
 
-In electronics,protyping is required'which can be done using the soldering procedure.But it is not 
+In electronics,protoyping is required'which can be done using the soldering procedure.But it is not 
 
 economical, not reusableand causes loss of electrical and electronics components.Prototyping can 
 
