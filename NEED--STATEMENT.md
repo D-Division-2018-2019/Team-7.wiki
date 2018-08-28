@@ -3,9 +3,9 @@
 ## Need statement
 
 
-"Design a machine which can make styles and patterns which are to be created on cylindrical objects 
+"Design a machine which can make styles and patterns which are to be created on cylindrical tube.
 
- like flower vase , bottle,glass,etc. It should make these work automatically.
+ It should make these work automatically.
 
 ## REQUIREMENTS LIST :
 
@@ -30,7 +30,7 @@
 
  4.Portability.
 
- 5.Size of the cylindrical tube is 20 cm in height and 6 cm in diameter
+
 
 ### PCC CHART
   
@@ -79,18 +79,20 @@
                   
 3.design should be made with markers.
 
-4.working capacity - minimum 3 hrs per day
+4.working capacity - It should work continuously for 3 hrs per day.
 
 
 ## Problem definition:
 
+
 ### Version 1.2:
+
                   
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
 on a cylindrical tube which is 20 cm in height and diameter is 6 cm. It should make the designs automatically,
                      
-should be safe to use, it should finish designing as early as possible, it should be portable to use,
+should be safe to use, it should finish designing as early as possible, it should be portable,
 
 it should design the given pattern. The size of the object given is 20 cm in length, 6 cm in diameter,
 
