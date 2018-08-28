@@ -305,15 +305,17 @@ FIG EGG BOT[9]
 ## INFORMATION:
 
 
-As the name implies,the egg bot can create a graphic image,drawing or photograph on an cylindrical objects.
+As the name implies,the egg bot can create a graphic image,drawing or photograph on an 
 
-You can create egg resembling the family members and have fun separating"good eggs"from the bad eggs.
+cylindrical objects.You can create egg resembling the family members and have fun separating
 
-Other holiday uses include decorating christmas ornaments and etching mini pumpkins .Advanced users 
+"good eggs"from the bad eggs.Other holiday uses include decorating christmas ornaments
 
-can put designs on wine glasses substituting an engraving tool for pen,you can create designs in hard 
+ and etching mini pumpkins .Advanced users can put designs on wine glasses substituting an 
 
-objects designs .you may use  just any round or egg shape object between 1.25"  and 4.25"in diameter .
+engraving tool for pen,you can create designs in hard objects designs .
+
+You may use  just any round or egg shape object between 1.25"  and 4.25"in diameter .
 
 
 
