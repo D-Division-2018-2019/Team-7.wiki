@@ -296,6 +296,7 @@ As the name implies,the egg bot canre-create a graphic image,drawing or photogra
 5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-arduino)
 * ARDUINO IDE WORKING PRINCIPLE-THE LINK USED(https://en.wikipedia.org/wiki/Arduino#IDE)
 * ARDUINO IDE MECHANISM-THE LINK USED(https://www.arduino.cc/)
+6. EGG BOT-THE LINK USED(https://www.jameco.com/Jameco/workshop/productnews/egg-bot.html)
 
 
 # THE PHOTOS LINKS:-
@@ -308,6 +309,8 @@ As the name implies,the egg bot canre-create a graphic image,drawing or photogra
 * SERVO MOTOR DIAGRAM-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)
 4. ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)
 * ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)
+*EGG BOT-THE LINK USED(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)
+
 
 ##  Videos link:
 
