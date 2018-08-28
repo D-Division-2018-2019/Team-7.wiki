@@ -30,7 +30,7 @@ objects) placed in it . It will also results in a saving of resource , time , et
  ##  Information:
 
 
-This is the machine which can make varieties of designs on cylindrical objects like glasses ,flower  vase, 
+This is the machine which can make varieties of designs on cylindrical objects like glasses ,flower vase, 
 
 bottles,etc.The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen holder,
 
@@ -52,21 +52,21 @@ FIG-STEPPER MOTOR[1]
                      
 A 'Stepper motor' or or 'Step motor' is a brushless DC electric motor that divides a full rotation into 
          
-a number of equal steps.The motors position can then be commanded to move and hold at one of these steps 
- 
-without any position sensor for feedback (an open-loop controller)'as long as the motor is carefully 
+a number of equal steps.The motors position can then be commanded to move and hold at one of 
 
-sized to the application in respect to torque and speed.
+these steps without any position sensor for feedback (an open-loop controller)'as long as the 
+
+motor is carefully sized to the application in respect to torque and speed.
 
 
  ## WORKING PRINCIPLE OF STEPPER MOTOR:-
 
 
-Stepper motor is a speacially designed DC motor that can be 
-                
-driven by giving excitation pulses to the phase vindings they cannot be driven by just connecting the 
+Stepper motor is a speacially designed DC motor that can be driven by giving excitation 
 
-positive and negative leads of the power supply the motor moves in steps according to this sequence.  
+pulses to the phase vindings they cannot be driven by just connecting the positive and 
+
+negative leads of the power supply the motor moves in steps according to this sequence.  
             
         
 ![stepper motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u)           
@@ -78,9 +78,9 @@ FIG-STEPPER MOTOR[2]
 
 A 'stepper motor' is an electromechanical device. It converts electrical power into mechanical power.
 
-the motor's position can be controlled accurately without any feedback mechanism' as long as the motor 
- 
-is carefully sized to the application. Stepper motor's are similar to switched reluctance motors.
+the motor's position can be controlled accurately without any feedback mechanism' as long as the 
+
+motor is carefully sized to the application. Stepper motor's are similar to switched reluctance motors.
 
 
                                                  
@@ -99,21 +99,21 @@ A 'BREAD BOARD' is a construction base for prototyping of electonics. Originally
 
 a bread board, a poished piece of wood used for slicing bread. In the 1970's the solderness bread 
 
-board (a.k.a, plugboard,a terminal array board) became available and nowadays the term 'breadboard'
+board (a.k.a, plugboard,a terminal array board) became available and nowadays the term 
 
-is commonly used to refer to these.Because the solderness bread board does not require soldering' it 
+'breadboard' is commonly used to refer to these.Because the solderness bread board does 
 
-is reusable. This makes it easy to use for creating temporary prototypes and experimenting with the 
+not require soldering' it is reusable. This makes it easy to use for creating temporary 
 
-circuit design.For this reason, solderness breadboard types did not have this property. A strip 
+prototypes and experimenting with the circuit design.For this reason, solderness breadboard 
 
-board(veroboard) and similar prototyping printed circuitboards,which are used to build semi-permanent 
+types did not have this property. A strip board(veroboard) and similar prototyping printed 
 
-soldered prototypes or one -off's cannot easily be refused. A veriety of electronic systems maybe 
+circuitboards,which are used to build semi-permanent soldered prototypes or one -off's cannot 
 
-prototyped by using bread boards,from small analog and digital circuits to complete central processing 
+easily be refused. A veriety of electronic systems maybe prototyped by using bread boards,from 
 
-units(cpu's).
+small analog and digital circuits to complete central processing units(cpu's).
 
 
 ##  WORKING PRINCIPLE OF BREAD BOARD:-
@@ -121,11 +121,11 @@ units(cpu's).
 
 'Bread board' is a great tool to design and test your circuits. You do not need to solder wires and 
 
-components to make a circuit while using a bread board. It is easier to mount components and refuse 
-  
-them.Since,components are not soldered you can change your circuit design at any point without any 
-           
-hassle.
+components to make a circuit while using a bread board. It is easier to mount components and 
+
+refuse them.Since,components are not soldered you can change your circuit design at any point 
+
+without any hassle.
 
 
 ![bread board](https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)
@@ -137,13 +137,15 @@ FIG-BREAD BOARD[4]
 
 In electronics,protyping is required'which can be done using the soldering procedure.But it is not 
 
-economical, not reusableand causes loss of electrical and electronics components.Prototyping can be 
+economical, not reusableand causes loss of electrical and electronics components.Prototyping can 
 
-defined as creating a sample of a product or circuit for testing,analyzing which is used for enhancing 
+be defined as creating a sample of a product or circuit for testing,analyzing which is used for 
 
-original product or circuit.in this prototyping process'the components are connected  together by 
+enhancing original product or circuit.In this prototyping process'the components are connected  
 
-melting or using filler metal which is having a low melting point compared to adjoining metals.
+together by melting or using filler metal which is having a low melting point compared to adjoining 
+
+metals.
 
                     
 # SERVO MOTOR
@@ -294,20 +296,25 @@ FIG-ARDUINO CHIP[8]
  sheet something online     
  
 
-#EGG BOT
+# EGG BOT
+
+
 ![EGG BOT](http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)
 FIG EGG BOT[9]
 
+## INFORMATION:
 
-As the name implies,the egg bot canre-create a graphic image,drawing or photographon an eastr egg.Y ou can create egg 
 
-resembling the family members and have fun seaparating"good eggs"from the bad eggs.other holiday uses include decorating 
+As the name implies,the egg bot can create a graphic image,drawing or photograph on an cylindrical objects.
 
-chrimas ornaments and etching mini pumpkins .advanced users can put designs on wine glassesvsubstituting an engraving tool 
+You can create egg resembling the family members and have fun separating"good eggs"from the bad eggs.
 
-for pen,you can create designs in hard objects designs .you may use  just any round or egg shape object 
+Other holiday uses include decorating christmas ornaments and etching mini pumpkins .Advanced users 
 
-betwween 1.25"  and 4.25"in dialeter .
+can put designs on wine glasses substituting an engraving tool for pen,you can create designs in hard 
+
+objects designs .you may use  just any round or egg shape object between 1.25"  and 4.25"in diameter .
+
 
 
 # TABLE.1. INFORMATION COLLECTED BY VARIOUS SOURCES.
