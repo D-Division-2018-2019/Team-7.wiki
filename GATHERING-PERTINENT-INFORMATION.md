@@ -275,7 +275,6 @@ You may use  just any round or egg shape object between 1.25"  and 4.25"in diame
 |9.|DRILLING MACHINE|314|
 |10.|SCREW DRIVER|50|
 |11.|MARKERS|20|
-|TOTAL|    |2919|
 
 
                 
