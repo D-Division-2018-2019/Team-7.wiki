@@ -332,6 +332,13 @@ Cylindrical tube:-
  this vedio helps us to gain knowledge on how to use stepper motor in our model, through which we can rotate the 
 
  cylindrical tube when it is done designing on one side, moving to the next side of the tube. 
+5. CONVERTING ROTATION TO ROTARY AND LINEAR RECIPROCATING MOTION- INSPIRE INKOGNITO-PUBLISHED ON-NOV 11 2015
+(https://youtu.be/FnjQEXBqYdY)   
+
+
+
+
+
 
 
                                    
