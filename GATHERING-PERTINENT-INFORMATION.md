@@ -324,6 +324,14 @@ Cylindrical tubes and Marker.
 
 Cylindrical tube:-
 
-4. https://www.instructables.com/id/DIY-Arduino-controlled-Egg-Bot/
+4.  CONTROLLING STEPPER MOTOR WITH TIME SENSITIVE LOOPS :- BY PHILO MECH :- Published on Jan 26 2015 
+
+ https://www.youtube.com/watch?v=YGWSpHJcd6Q:-
+
+ this vedio helps us to gain knowledge on how to use stepper motor in our model, through which we can rotate the 
+
+ cylindrical tube when it is done designing on one side, moving to the next side of the tube. 
+
+
                                    
                   
