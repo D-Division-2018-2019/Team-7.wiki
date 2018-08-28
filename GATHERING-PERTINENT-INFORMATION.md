@@ -374,16 +374,16 @@ m)5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-a
 
 # THE PHOTOS LINKS:-
 
-*  STEPPER MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg)[1]
-* STEPPER MOTOR DIAGRAM-THE LINK USED(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u )[2]
+*  STEPPER MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) [1]
+* STEPPER MOTOR DIAGRAM-THE LINK USED(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u ) [2]
 *  BREAD BOARD-THE LINK USED
-(https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png)[3]
-* BREAD BOARD DIAGRAM-THE LINK USED(https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)[4]
-*  SERVO MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)[5]
-* SERVO MOTOR DIAGRAM-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)[6]
-*  ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)[7]
-* ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)[8]
-*EGG BOT-THE LINK USED(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)[9]
+(https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png) [3]
+* BREAD BOARD DIAGRAM-THE LINK USED(https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png) [4]
+*  SERVO MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg) [5]
+* SERVO MOTOR DIAGRAM-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png) [6]
+*  ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg) [7]
+* ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png) [8]
+*EGG BOT-THE LINK USED(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg) [9]
 
 
 ##  Videos link:
