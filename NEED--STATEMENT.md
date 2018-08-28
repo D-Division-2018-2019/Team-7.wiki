@@ -63,11 +63,11 @@
 
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
- on a cylindrical tube which is 20 cm in height and diameter is 6 cm ". It should make the designs automatically,
-                     
- should be safe to use, it should finish the designing as early as possible, it should be portable to use,
+ on a cylindrical tube which is 20 cm in height and diameter is 6 cm ". It should make the designs
 
- it should design the given pattern. 
+ automatically, should be safe to use, it should finish the designing as early as possible, it 
+
+should be portable to use, it should design the given pattern. 
              
 
   
