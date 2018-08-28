@@ -27,7 +27,8 @@ objects) placed in it . It will also results in a saving of resource , time , et
 
 
 
- ##  Information
+ ##  Information:
+
 
 This is the machine which can make varieties of designs on cylindrical objects like glasses ,flower  vase, 
 
@@ -35,9 +36,11 @@ bottles,etc.The components used are -stepper motor, cylindrical objects, marker,
 
 PCB or bread board,power supply,servo motors,soldering wire,screw driver,drilling machine,softwares like-
 
-arduino IDE,matlab with arduino,
+arduino IDE,matlab with arduino.
 
-# STEPPER MOTOR
+
+# STEPPER MOTOR:
+
 
 ![stepper motor](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) 
 
@@ -55,18 +58,23 @@ without any position sensor for feedback (an open-loop controller)'as long as th
 
 sized to the application in respect to torque and speed.
 
+
  ## WORKING PRINCIPLE OF STEPPER MOTOR:-
+
 
 Stepper motor is a speacially designed DC motor that can be 
                 
 driven by giving excitation pulses to the phase vindings they cannot be driven by just connecting the 
 
-positive and negative leads of the power supply the motor moves in steps according to this sequence.              
+positive and negative leads of the power supply the motor moves in steps according to this sequence.  
+            
         
 ![stepper motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u)           
 FIG-STEPPER MOTOR[2]
 
+
 ##  MECHANISM OF STEPPER MOTOR:-
+
 
 A 'stepper motor' is an electromechanical device. It converts electrical power into mechanical power.
 
@@ -78,9 +86,11 @@ is carefully sized to the application. Stepper motor's are similar to switched r
                                                  
  # BREAD BOARD                                          
 
-![bread board](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png) 
+![bread board](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png)
+ 
 
 FIG-BREAD BOARD[3]
+
 
 ## INFORMATION ABOUT BREAD BOARD:-
 
@@ -124,6 +134,7 @@ FIG-BREAD BOARD[4]
 
  ## MECHANISM OF BREAD BOARD:-
 
+
 In electronics,protyping is required'which can be done using the soldering procedure.But it is not 
 
 economical, not reusableand causes loss of electrical and electronics components.Prototyping can be 
@@ -155,6 +166,7 @@ robotics,CNC machinery or automated manufacture
 
  ##  WORKING PRINCIPLES OF SERVO MOTORS:-
 
+
  This error signals acts as the input for motor  and motor starts rotating .Now motor
  
  shaft is connected with potentiometer as the motor rotates so the potentiometer and
@@ -171,6 +183,7 @@ robotics,CNC machinery or automated manufacture
 
 
 ##  MECHANISM OF SERVO MOTOR:-
+
 
 A servo motor is a close-loop servo mechanism that uses position feedback to control its motion
  
@@ -213,15 +226,20 @@ FIG-ARDUINO CHIP[7]
                                         
 ##  INFORMATION ABOUT ARDUINO CHIP:-
 
+
+
 It consists of both a physical programmable circuit board(often referred to as 
 
 microcontroller) and a piece of software, or IDE (INTEGRATED DEVELOPMENT
  
 ENVIRONMENT)that runs on your computer,used to write and upload code to the physical 
 
-board 
+board. 
+
 
 ## HOW TO PROGRAM A ARDUINO IDE:-
+
+
 
 THE ARDUINO INTEGRATED DEVELOPMENT ENVIRONMENT(IDE) is a cross-platform application (for
  
@@ -264,6 +282,8 @@ FIG-ARDUINO CHIP[8]
 
                                                                                          
  ##  HOW DOES ARDUINO WORK-
+
+
                                 
  Arduino is an open-source electronics platform based on easy to use hardware and software
  
@@ -287,9 +307,11 @@ chrimas ornaments and etching mini pumpkins .advanced users can put designs on w
 
 for pen,you can create designs in hard objects designs .you may use  just any round or egg shape object 
 
-betwween 1.25"  and 4.25"in dialeter 
+betwween 1.25"  and 4.25"in dialeter .
+
 
 # TABLE.1. INFORMATION COLLECTED BY VARIOUS SOURCES.
+
 
 
 |SL.NO|COMPONENTS OR PARTS USED| MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
@@ -301,6 +323,25 @@ betwween 1.25"  and 4.25"in dialeter
 |3.|SERVO MOTOR|A close-loop servo mechanism that uses position feedback to control its motion and final position|(https://en.wikipedia.org/wiki/Servomechanis|
 |4.|AURDUINO IDE|SOFTWARE|(https://en.wikipedia.org/wiki/Arduino#IDE)|
 |5.|EGG BOT|DRAWS DESIGN|(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)|
+
+
+# COST ESTIMATION:
+
+
+|SL.NO|COMPONENTS|ESTIMATED COST (RS)|
+|-----|----------|-------------------|
+|1.|STEPPER MOTOR|550|
+|2.|BREAD BORD|450|
+|3.|SERVO MOTOR|325|
+|4.|AURDUINO UNO|480|
+|5.|CIRCUIT BOARD|450|
+|6.|NUT AND BOALTS|100|
+|7.|WIRES|100|
+|8.|SOLDERING WIRE|80|
+|9.|DRILLING MACHINE|314|
+|10.|SCREW DRIVER|50|
+|11.|MARKERS|20|
+|TOTAL|    |2919|
 
 
                 
@@ -326,15 +367,16 @@ m)5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-a
 
 # THE PHOTOS LINKS:-
 
-1. STEPPER MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) 
-* STEPPER MOTOR DIAGRAM-THE LINK USED(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u )
-2. BREAD BOARD-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png)
-* BREAD BOARD DIAGRAM-THE LINK USED(https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)
-3. SERVO MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)
-* SERVO MOTOR DIAGRAM-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)
-4. ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)
-* ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)
-*EGG BOT-THE LINK USED(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)
+*  STEPPER MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg)[1]
+* STEPPER MOTOR DIAGRAM-THE LINK USED(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u )[2]
+*  BREAD BOARD-THE LINK USED
+(https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png)[3]
+* BREAD BOARD DIAGRAM-THE LINK USED(https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png)[4]
+*  SERVO MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg)[5]
+* SERVO MOTOR DIAGRAM-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png)[6]
+*  ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg)[7]
+* ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png)[8]
+*EGG BOT-THE LINK USED(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)[9]
 
 
 ##  Videos link:
