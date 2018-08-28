@@ -1,4 +1,7 @@
 # GATHERING PERTINENT INFORMATION:
+
+## CYLINDRICAL DRAWING ROBOT.
+
 ##  PROBLEM DEFINITION:-
 
 As the today's world is moving rapidly towards the automation and robotic there is a need for a 
@@ -276,14 +279,36 @@ FIG-ARDUINO CHIP[8]
 FIG EGG BOT[9]
 
 
-As the name implies,the egg bot canre-create a graphic image,drawing or photographon an eastr egg.Y ou can create egg resembling the family members and have fun seaparating"good eggs"from the bad eggs.other holiday uses include decorating chrimas ornaments and etching mini pumpkins .advanced users can put designs on wine glassesvsubstituting an engraving tool for pen,you can create designs in hard objects designs .you
- may use  just any round or egg shape object betwween 1.25"  and 4.25"in dialeter 
+As the name implies,the egg bot canre-create a graphic image,drawing or photographon an eastr egg.Y ou can create egg 
+
+resembling the family members and have fun seaparating"good eggs"from the bad eggs.other holiday uses include decorating 
+
+chrimas ornaments and etching mini pumpkins .advanced users can put designs on wine glassesvsubstituting an engraving tool 
+
+for pen,you can create designs in hard objects designs .you may use  just any round or egg shape object 
+
+betwween 1.25"  and 4.25"in dialeter 
+
+# TABLE.1. INFORMATION COLLECTED BY VARIOUS SOURCES.
+
+
+|SL.NO|COMPONENTS OR PARTS USED| MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
+|-----|------------------------|---------------------------------------|-----|
+|     |ELECTRONICS |MECHANICAL |                                       |     |
+|-----|------------------------|---------------------------------------|-----|
+|1.   |STEPPER MOTOR           | IT CONVERTS ELECTRICAL POWER INTO MECHANICAL POWER|(https://www.elprocus.com/stepper-motor-types-advantages-applications/)  |
+|2.   |BREAD BOARD  | SOLDERING PROCEDURE |(https://www.elprocus.com/a-brief-on-breadboard-basics-and-connections/)|
+|3.|SERVO MOTOR|A close-loop servo mechanism that uses position feedback to control its motion and final position|(https://en.wikipedia.org/wiki/Servomechanis|
+|4.|AURDUINO IDE|SOFTWARE|(https://en.wikipedia.org/wiki/Arduino#IDE)|
+|5.|EGG BOT|DRAWS DESIGN|(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)|
+
 
                 
 
 ## # LINKS:-
 
 1.INFORMATION ABOUT CYLINDRICAL ROBOT-THE LINK USED IS(https://www.instructables.com/id/Drawing-Robot/)
+
 2.STEPPER MOTOR-THE LINK USED IS(https://en.wikipedia.org/wiki/Stepper_motor)
 * STEPPER MOTOR WORKING PRINCIPLE-THE LINK USED(https://embedjournal.com/stepper-motors-introduction-and-working-principle/)
 * STEPPER MOTOR MECHANISM-THE LINK USED(https://www.elprocus.com/stepper-motor-types-advantages-applications/)
@@ -292,8 +317,8 @@ As the name implies,the egg bot canre-create a graphic image,drawing or photogra
 * BREAD BOARD MECHANISM-THE LINK USED(https://www.elprocus.com/a-brief-on-breadboard-basics-and-connections/)
 4. SERVO MOTOR-THE LINK USED(https://en.wikipedia.org/wiki/Servomotor)
 * SERVO MOTOR WORKING PRINCIPLE-THE LINK USED(https://circuitdigest.com/article/servo-motor-basics)
-* SERVO MOTOR MECHANISM-THE LINK USED(https://en.wikipedia.org/wiki/Servomechanism)
-5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-arduino)
+* SERVO MOTOR MECHANISM-THE LINK USED(https://en.wikipedia.org/wiki/Servomechanis
+m)5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-arduino)
 * ARDUINO IDE WORKING PRINCIPLE-THE LINK USED(https://en.wikipedia.org/wiki/Arduino#IDE)
 * ARDUINO IDE MECHANISM-THE LINK USED(https://www.arduino.cc/)
 6. EGG BOT-THE LINK USED(https://www.jameco.com/Jameco/workshop/productnews/egg-bot.html)
