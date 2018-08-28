@@ -259,7 +259,7 @@ You may use  just any round or egg shape object between 1.25"  and 4.25"in diame
 |5.|EGG BOT|DRAWS DESIGN|(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg)|
 
 
-# COST ESTIMATION:
+# ESTIMATED RATES OF COMPONENTS:-
 
 
 |SL.NO|COMPONENTS|ESTIMATED COST (RS)|
