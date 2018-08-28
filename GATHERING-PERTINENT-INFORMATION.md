@@ -295,7 +295,7 @@ As the name implies,the egg bot canre-create a graphic image,drawing or photogra
 * SERVO MOTOR MECHANISM-THE LINK USED(https://en.wikipedia.org/wiki/Servomechanism)
 5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-arduino)
 * ARDUINO IDE WORKING PRINCIPLE-THE LINK USED(https://en.wikipedia.org/wiki/Arduino#IDE)
-* ARDUINO IDE MECHANISM-THE LINK USED(
+* ARDUINO IDE MECHANISM-THE LINK USED(https://www.arduino.cc/)
 
 
 # THE PHOTOS LINKS:-
