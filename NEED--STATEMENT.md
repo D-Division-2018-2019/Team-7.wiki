@@ -129,7 +129,7 @@ it should design the given pattern. The size of the object given is 20 cm in len
 
 the budget of the machine should not exceed Rs.4000,it should be portable,it should make designs 
 
-with markers,it should work continously for 3 hrs , and the machine should be small as possible.
+with markers,it should work continuosly for 3 hrs , and the machine should be small as possible.
 
 The machine should design the pattern which will take the input from the computer,
 
