@@ -30,13 +30,13 @@ objects) placed in it . It will also results in a saving of resource , time , et
  ##  Information:
 
 
-This is the machine which can make varieties of designs on cylindrical objects like glasses ,flower vase, 
+This is the machine which can make varieties of designs on cylindrical objects like glasses ,
 
-bottles,etc.The components used are -stepper motor, cylindrical objects, marker,nut and bolts,pen holder,
+flower vase, bottles,etc.The components used are -stepper motor, cylindrical objects, marker,
 
-PCB or bread board,power supply,servo motors,soldering wire,screw driver,drilling machine,softwares like-
+nut and bolts,pen holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver,
 
-arduino IDE,matlab with arduino.
+drilling machine,softwares like-arduino IDE,matlab with arduino.
 
 
 # STEPPER MOTOR:
