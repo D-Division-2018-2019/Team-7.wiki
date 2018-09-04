@@ -8,6 +8,13 @@ not exceed Rs.4000,it should be portable,it should make designs with markers,it 
 continuously for 3 hrs , and the machine should be small as possible.The machine should design 
 the pattern which will take the input from the computer, it must work automatically based on 
 given orders, it should move automatically , it must indicate the processes.
+
+# Use case diagram 
+
+
+![use case](https://user-images.githubusercontent.com/42585095/45021380-41700780-afe6-11e8-8061-a12a9c179eba.png)
+
+
                     
 # USE CASE TABLE
 
@@ -72,7 +79,7 @@ FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4
 DRAWING THE DESIGNS|COMPUTER|MOBILE|
  
 
-![use case](https://user-images.githubusercontent.com/42585095/45021380-41700780-afe6-11e8-8061-a12a9c179eba.png)
+
 
 
 
