@@ -98,6 +98,7 @@ INPUTS AND OUTPUTS
 # Glass box with systems:
 
 ![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
+![diagram](https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jpg)
 
 
 
