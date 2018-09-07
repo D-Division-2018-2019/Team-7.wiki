@@ -86,20 +86,18 @@ INPUTS AND OUTPUTS
 |-----|------|
 |POWER|HEAT|
 |MATERIAL|CYLINDRICAL TUBE AND MARKER|
+
 |DESIGN|DESIGNED CYLINDRICAL TUBE|
 
-
-## LIST OF THE FUNCTIONS OF THE MACHINE
-
-
-
-
-
- 
    
 ## GLASS BOX FOR THE ABOVE FUNCTION:
 
 ![glass box](https://user-images.githubusercontent.com/42585095/45207666-6b6f3700-b23d-11e8-813e-00a3bee7f795.png)
+
+
+# Glass box with systems:
+
+![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
 
 
 
