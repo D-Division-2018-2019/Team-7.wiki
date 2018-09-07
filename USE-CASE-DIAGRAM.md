@@ -27,6 +27,8 @@ given orders, it should move automatically , it must indicate the processes.
 5. UNLOADING OF MARKER
 
 INPUTS AND OUTPUTS
+
+
 |INPUTS|OUTPUTS|
 |------|-------|
 |Marker|Marker| 
@@ -38,8 +40,10 @@ INPUTS AND OUTPUTS
 **List the task actions performed by user associated with each function.**
 
 |FUNCTION (1)|FUNCTION (2)|FUNCTION(3)|
-|(a)LOADING CYLINDRICAL TUBE|      INPUT FROM THE COMPUTER|
-|(b)UNLOADING OF CYLINDRICAL TUBE|
+|------------|------------|-----------|
+|LOADING CYLINDRICAL TUBE|INPUT FROM THE COMPUTER|LOADING AND UNLOADING|
+|UNLOADING OF CYLINDRICAL TUBE|SELECTING THE DESIGN|(a)LOADING THE MARKER AND (b)UNLOADING THE MARKER|
+                                                  
 
 # USE CASE:LOADING AND UNLOADING OF CYLINDRICAL TUBE
 
