@@ -117,9 +117,7 @@ INPUTS AND OUTPUTS
 
 
 
-![diagram](https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jpg)
-
-
+![diagram](https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jp
 
 
 
