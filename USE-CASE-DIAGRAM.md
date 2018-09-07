@@ -1,6 +1,6 @@
 # USE CASE DIAGRAM
 
-## _PROBLEM DEFINATION : 
+## PROBLEM DEFINATION : 
 
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created on 
 cylindrical tube. It should make the designs automatically, it should be safe to use, it should 
@@ -25,6 +25,10 @@ given orders, it should move automatically , it must indicate the processes.
 3. INPUT FROM THE COMPUTER
 4. UNLOADING OF CYLINDRICAL TUBE
 5. UNLOADING OF MARKER
+
+INPUTS AND OUTPUTS
+|INPUTS|OUTPUTS|
+|-------|-------
 
 # USE CASE:LOADING AND UNLOADING OF CYLINDRICAL TUBE
 
@@ -62,6 +66,14 @@ given orders, it should move automatically , it must indicate the processes.
 |POWER|HEAT|
 |MATERIAL|CYLINDRICAL TUBE AND MARKER|
 |DESIGN|DESIGNED CYLINDRICAL TUBE|
+
+
+## LIST OF THE FUNCTIONS OF THE MACHINE
+
+
+
+
+
  
    
 ## GLASS BOX FOR THE ABOVE FUNCTION:
