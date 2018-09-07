@@ -26,9 +26,6 @@ given orders, it should move automatically , it must indicate the processes.
 4. UNLOADING OF CYLINDRICAL TUBE
 5. UNLOADING OF MARKER
 
-INPUTS AND OUTPUTS
-|INPUTS|OUTPUTS|
-|-------|-------
 
 # USE CASE:LOADING AND UNLOADING OF CYLINDRICAL TUBE
 
