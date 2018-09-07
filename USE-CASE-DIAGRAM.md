@@ -1,7 +1,9 @@
 # USE CASE DIAGRAM
 
 ## _PROBLEM DEFINATION : 
-"Design a cylindrical drawing robot which can make styles and patterns which are to be created on cylindrical tube. It should make the designs automatically, it should be safe to use, it should 
+
+"Design a cylindrical drawing robot which can make styles and patterns which are to be created on 
+cylindrical tube. It should make the designs automatically, it should be safe to use, it should 
 finish designing in given time, it should be portable to use, it should design the given pattern.
 The size of the object given is 20 cm in length, 6 cm in diameter, the budget of the machine should 
 not exceed Rs.4000,it should be portable,it should make designs with markers,it should work 
@@ -24,14 +26,34 @@ given orders, it should move automatically , it must indicate the processes.
 4. UNLOADING OF CYLINDRICAL TUBE
 5. UNLOADING OF MARKER
 
-# USE CASE LOADING
-|STEPS|USER ACTIONS|MACHINE ACTIONS
-|-----|------------|--------------
-|1.|SWITCH ON THE MACHINE|INDICATING READY TO LOAD
-|2.|LOADING OF THE CYLINDRICAL TUBE|ACCEPTING THE CYLINDRICAL TUBE
-|3.|LOADING OF THE MARKER|ACCEPTING THE MARKER
+# USE CASE:LOADING AND UNLOADING OF CYLINDRICAL TUBE
 
-#USE CASE INPUT FROM THE COMPUTER
+|USER ACTIONS|MACHINE ACTIONS|
+|------------|---------------|
+|SWITCH ON THE MACHINE|INDICATING READY TO LOAD
+|LOADING OF THE CYLINDRICAL TUBE|ACCEPTING THE CYLINDRICAL TUBE
+|****|INDICATING THE PROCESS OF COMPLETION
+|UNLOADING OF CYLINDRICAL TUBE|****|
+
+# USE CASE:INPUT FROM THE COMPUTER
+
+|USER ACTION|MACHINE ACTION|
+|-----------|--------------|
+|SEND THE DESIGN|ACCEPTING OF DESIGN
+|****|GIVING INPUT  TO THE COMPUTER
+|****|MOVEMENT OF MACHINE
+|****|MOVEMENT OF TUBE
+|****|FEEDING BY THE MARKER
+|COLLECTING DESIGNED TUBE|****
+
+# USE CASE: LOADING AND UNLOADING OF MARKER
+
+|USER ACTION|MACHINE ACTION|
+|-----------|--------------|
+|PLACING THE MARKER IN HOLDER|ACCEPTING THE MARKER
+|****|INDICATING TO CHANGE THE MARKER
+|UNLOADING THE MARKER|RELEASING MARKER FROM HOLDER
+ 
    
 ## GLASS BOX FOR THE ABOVE FUNCTION:
 
