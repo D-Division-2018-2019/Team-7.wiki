@@ -26,6 +26,20 @@ given orders, it should move automatically , it must indicate the processes.
 4. UNLOADING OF CYLINDRICAL TUBE
 5. UNLOADING OF MARKER
 
+INPUTS AND OUTPUTS
+|INPUTS|OUTPUTS|
+|------|-------|
+|Marker|Marker| 
+|cylindrical tube|designed cylindrical tube|
+|data|data|
+|ENERGY|HEAT|
+
+
+**List the task actions performed by user associated with each function.**
+
+|FUNCTION (1)|FUNCTION (2)|FUNCTION(3)|
+|(a)LOADING CYLINDRICAL TUBE|      INPUT FROM THE COMPUTER|
+|(b)UNLOADING OF CYLINDRICAL TUBE|
 
 # USE CASE:LOADING AND UNLOADING OF CYLINDRICAL TUBE
 
