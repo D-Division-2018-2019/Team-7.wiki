@@ -36,8 +36,14 @@ INPUTS AND OUTPUTS
 |data|data|
 |ENERGY|HEAT|
 
+# Black box for above input and outputs
 
-**List the task actions performed by user associated with each function.**
+
+![blackbox2](https://user-images.githubusercontent.com/42585095/45222283-f9144c00-b268-11e8-9bb5-6af6ee7eaaa6.png)
+
+
+
+## List the task actions performed by user associated with each function.
 
 |FUNCTION (1)|FUNCTION (2)|FUNCTION(3)|
 |------------|------------|-----------|
