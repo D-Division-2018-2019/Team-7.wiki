@@ -238,7 +238,13 @@ engraving tool for pen,you can create designs in hard objects designs .
 
 You may use  just any round or egg shape object between 1.25"  and 4.25"in diameter .
 
+# PRINTING MECHANISM:-
+The inked plate presses onto a soft  roller transferring the printed images onto it then the roller presses against the printing surface so instead of the press directly printing the surface the printed image is first offset to the roller and only then transferred across
+![PRINTING MECHANISM](https://upload.wikimedia.org/wikipedia/en/9/96/Fab%40Home_Model_2_3D_printer.jpg)
 
+# SENSORS
+It is a device that detects and responds to some type of input to physical environment.the  specific input could be light ,heat, motion,moisture,pressure or any of great number of other environment phenomena the output is generally a signal that is converted to human readable display at the sensor location or transmitted electronically over anetwork for reading or further processing
+![SENSORS](https://upload.wikimedia.org/wikipedia/commons/d/de/%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D1%96_%D0%B4%D0%B0%D1%82%D1%87%D0%B8%D0%BA%D0%B8.jpg)
 
 # TABLE.1. INFORMATION COLLECTED BY VARIOUS SOURCES.
 
@@ -302,6 +308,9 @@ m)5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-a
 *  ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg) [7]
 * ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png) [8]
 *EGG BOT-THE LINK USED(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg) [9]
+* PRINTING MECHANISM:- THE LINK USED IS(https://upload.wikimedia.org/wikipedia/en/9/96/Fab%40Home_Model_2_3D_printer.jpg)
+(https://www.explainthatstuff.com/how-printing-works.html)
+* SENSORS- THE LINK USED IS (https://whatis.techtarget.com/definition/sensor)(https://upload.wikimedia.org/wikipedia/commons/d/de/%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D1%96_%D0%B4%D0%B0%D1%82%D1%87%D0%B8%D0%BA%D0%B8.jpg0_)
 
 1. Egg bot working on a pool :Leighton Jones: published on June 14,2012:- 
 
