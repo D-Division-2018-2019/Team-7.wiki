@@ -75,9 +75,8 @@ given orders, it should move automatically , it must indicate the processes.
    
 ## GLASS BOX FOR THE ABOVE FUNCTION:
 
-![glass box](https://user-images.githubusercontent.com/42585095/45205538-4e376a00-b237-11e8-8151-1aeeb91cb795.png)
+![glass box](https://user-images.githubusercontent.com/42585095/45207666-6b6f3700-b23d-11e8-813e-00a3bee7f795.png)
 
- 
 
 
 
