@@ -102,7 +102,7 @@ INPUTS AND OUTPUTS
 # MORPHOLOGICAL CHART:
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|MEAN 5
 |--------|------|------|------|------|------|
-|INDICATION|LED LIGHTS|![2018-09-07 10](https://user-images.githubusercontent.com/42504948/45253015-716c3180-b37d-11e8-973d-9e409c7730d2.png)|![2018-09-07 9](https://user-images.githubusercontent.com/42504948/45252910-e0e12180-b37b-11e8-9f89-7b0a8c0506f1.png)|![2018-09-07 6](https://user-images.githubusercontent.com/42504948/45252973-a4fa8c00-b37c-11e8-8aa9-7b3c1dd88ebd.png)|***|
+|INDICATION|![2018-09-07 11](https://user-images.githubusercontent.com/42504948/45253037-f8b9a500-b37d-11e8-9e2c-98e2cd3d7a4c.png) led lights|![2018-09-07 10](https://user-images.githubusercontent.com/42504948/45253015-716c3180-b37d-11e8-973d-9e409c7730d2.png) sound|![2018-09-07 9](https://user-images.githubusercontent.com/42504948/45252910-e0e12180-b37b-11e8-9f89-7b0a8c0506f1.png) screen display|![2018-09-07 6](https://user-images.githubusercontent.com/42504948/45252973-a4fa8c00-b37c-11e8-8aa9-7b3c1dd88ebd.png) vibrations|***|
 |SENSORS|IR SENSOR|BODY SENSOR|PIEZO SENSOR|ARUDUINO SENSOR|HEAT AND PRESSURE SENSOR|
 |MOVEMENT OF THE MARKER|SPRINGS|SYRINGES|DOOR HOLDERS|DIRECT CURRENT|*****|
 |MOVEMENT OF THE CYLINDRICAL TUBE|GEAR|DC- MOTOR|PULLEYS|STEERING MECHANISM|******|
