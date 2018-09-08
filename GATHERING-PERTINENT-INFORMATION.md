@@ -283,61 +283,77 @@ It is a device that detects and responds to some type of input to physical envir
 
 ## REFERENCES :-
 
-1.INFORMATION ABOUT CYLINDRICAL ROBOT-THE LINK USED IS(https://www.instructables.com/id/Drawing-Robot/)
+[1].INFORMATION ABOUT CYLINDRICAL ROBOT-THE LINK USED IS(https://www.instructables.com/id/Drawing-Robot/)
 
-2.STEPPER MOTOR-THE LINK USED IS(https://en.wikipedia.org/wiki/Stepper_motor)
-* STEPPER MOTOR WORKING PRINCIPLE-THE LINK USED(https://embedjournal.com/stepper-motors-introduction-and-working-principle/)
-* STEPPER MOTOR MECHANISM-THE LINK USED(https://www.elprocus.com/stepper-motor-types-advantages-applications/)
-3. BREAD BOARD-THE LINK USED(https://en.wikipedia.org/wiki/Breadboard)
-* BREAD BOARD WORKING PRINCIPLE-THE LINK USED(https://www.engineersgarage.com/insight/how-breadboard-works)
-* BREAD BOARD MECHANISM-THE LINK USED(https://www.elprocus.com/a-brief-on-breadboard-basics-and-connections/)
-4. SERVO MOTOR-THE LINK USED(https://en.wikipedia.org/wiki/Servomotor)
-* SERVO MOTOR WORKING PRINCIPLE-THE LINK USED(https://circuitdigest.com/article/servo-motor-basics)
-* SERVO MOTOR MECHANISM-THE LINK USED(https://en.wikipedia.org/wiki/Servomechanis
-m)5. ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-arduino)
-* ARDUINO IDE WORKING PRINCIPLE-THE LINK USED(https://en.wikipedia.org/wiki/Arduino#IDE)
-* ARDUINO IDE MECHANISM-THE LINK USED(https://www.arduino.cc/)
-6. EGG BOT-THE LINK USED(https://www.jameco.com/Jameco/workshop/productnews/egg-bot.html)
-*  STEPPER MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) [1]
-* STEPPER MOTOR DIAGRAM-THE LINK USED(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u ) [2]
-*  BREAD BOARD-THE LINK USED
+[2] STEPPER MOTOR-THE LINK USED IS(https://en.wikipedia.org/wiki/Stepper_motor)
+
+[3] STEPPER MOTOR WORKING PRINCIPLE-THE LINK USED(https://embedjournal.com/stepper-motors-introduction-and-working-principle/)
+
+[4] STEPPER MOTOR MECHANISM-THE LINK USED(https://www.elprocus.com/stepper-motor-types-advantages-applications/)
+
+[5]  BREAD BOARD-THE LINK USED(https://en.wikipedia.org/wiki/Breadboard)
+
+[6] BREAD BOARD WORKING PRINCIPLE-THE LINK USED(https://www.engineersgarage.com/insight/how-breadboard-works)
+
+[7] BREAD BOARD MECHANISM-THE LINK USED(https://www.elprocus.com/a-brief-on-breadboard-basics-and-connections/)
+
+[8] SERVO MOTOR-THE LINK USED(https://en.wikipedia.org/wiki/Servomotor)
+
+[9] SERVO MOTOR WORKING PRINCIPLE-THE LINK USED(https://circuitdigest.com/article/servo-motor-basics)
+
+[10] SERVO MOTOR MECHANISM-THE LINK USED(https://en.wikipedia.org/wiki/Servomechanism)[5].
+
+[11] ARDUINO IDE-THE LINK USED(https://learn.sparkfun.com/tutorials/what-is-an-arduino)
+
+[12] ARDUINO IDE WORKING PRINCIPLE-THE LINK USED(https://en.wikipedia.org/wiki/Arduino#IDE)
+
+[13] ARDUINO IDE MECHANISM-THE LINK USED(https://www.arduino.cc/)
+
+[14] EGG BOT-THE LINK USED(https://www.jameco.com/Jameco/workshop/productnews/egg-bot.html)
+
+[15]  STEPPER MOTOR-THE LINK USED:-
+(https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/1200px-Nema_17_Stepper_Motor.jpg) [1]
+
+[16] STEPPER MOTOR DIAGRAM-THE LINK USED(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hJgr3bBvLQBUwAkAQPp7tX5amJEUzDylHCJCOOa_iNowaO7u ) [2]
+
+[17] BREAD BOARD-THE LINK USED
 (https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/1200px-Final_render_pic_on_breadboard.png) [3]
-* BREAD BOARD DIAGRAM-THE LINK USED(https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png) [4]
-*  SERVO MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg) [5]
-* SERVO MOTOR DIAGRAM-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png) [6]
-*  ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg) [7]
-* ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png) [8]
-*EGG BOT-THE LINK USED(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg) [9]
-* PRINTING MECHANISM:- THE LINK USED IS(https://upload.wikimedia.org/wikipedia/en/9/96/Fab%40Home_Model_2_3D_printer.jpg)
+
+[18] BREAD BOARD DIAGRAM-THE LINK USED(https://cdn.pixabay.com/photo/2013/07/12/18/41/technology-153709_960_720.png) [4]
+
+[19]  SERVO MOTOR-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/d/d2/Servomotor_01.jpg) [5]
+
+[20] SERVO MOTOR DIAGRAM-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/3/3e/3D-Schnittmodell_einer_Motorspindel.png) [6]
+
+[21]  ARDUINO IDE-THE LINK USED(https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Arduino_ftdi_chip-2.jpg/800px-Arduino_ftdi_chip-2.jpg) [7]
+
+[22] ARDUINO IDE PROGRAMMING PRINCIPLE-THE LINK USED IS(https://upload.wikimedia.org/wikipedia/commons/7/7d/Arduino_Uno_Upload.png) [8]
+
+[23] EGG BOT-THE LINK USED(http://shop.emscdn.com/sites/eggbot/ebdlx_1600-2.jpg) [9]
+
+[24] PRINTING MECHANISM:- THE LINK USED IS(https://upload.wikimedia.org/wikipedia/en/9/96/Fab%40Home_Model_2_3D_printer.jpg)
 (https://www.explainthatstuff.com/how-printing-works.html)
-* SENSORS- THE LINK USED IS (https://whatis.techtarget.com/definition/sensor)(https://upload.wikimedia.org/wikipedia/commons/d/de/%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D1%96_%D0%B4%D0%B0%D1%82%D1%87%D0%B8%D0%BA%D0%B8.jpg0_)
 
-1. Egg bot working on a pool :Leighton Jones: published on June 14,2012:- 
+[25] SENSORS- THE LINK USED IS (https://whatis.techtarget.com/definition/sensor)(https://upload.wikimedia.org/wikipedia/commons/d/de/%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D1%96_%D0%B4%D0%B0%D1%82%D1%87%D0%B8%D0%BA%D0%B8.jpg0_)
 
- https://www.youtube.com/watch?v=YLS2vd2dFz0 : it shows all about how the egg bot works and also it helped
-
+[26] Egg bot working on a pool :Leighton Jones: published on June 14,2012:- 
+https://www.youtube.com/watch?v=YLS2vd2dFz0 : it shows all about how the egg bot works and also it helped
 to gain knowledge about our upcoming model which can easily design on cylindrical tube.
 
-2. LATHE MACHINE OPERATION:-BY MmmutGorakhpur :-published onAug 26 2015 :-
-
+[27] LATHE MACHINE OPERATION:-BY MmmutGorakhpur :-published onAug 26 2015 :-
 https://www.youtube.com/watch?v=XXpOwsD0fWM :- this vedio provides us the knoeledge of loading and unloading of 
-
 Cylindrical tubes and Marker.
 
-3. FLEXO PRINTING MACHINE:- By Eric meng:-Published on nov 24 2014 :-
-
- https://www.youtube.com/watch?v=oghks2rv_Ik:- Tihs vedio provides us the informaton about rotating the shft or the 
-
+[28] FLEXO PRINTING MACHINE:- By Eric meng:-Published on nov 24 2014 :-
+https://www.youtube.com/watch?v=oghks2rv_Ik:- Tihs vedio provides us the informaton about rotating the shft or the 
 Cylindrical tube:-
 
-4.  CONTROLLING STEPPER MOTOR WITH TIME SENSITIVE LOOPS :- BY PHILO MECH :- Published on Jan 26 2015 
-
- https://www.youtube.com/watch?v=YGWSpHJcd6Q:-
-
- this vedio helps us to gain knowledge on how to use stepper motor in our model, through which we can rotate the 
-
- cylindrical tube when it is done designing on one side, moving to the next side of the tube. 
-5. CONVERTING ROTATION TO ROTARY AND LINEAR RECIPROCATING MOTION- INSPIRE INKOGNITO-PUBLISHED ON-NOV 11 2015
+[29]  CONTROLLING STEPPER MOTOR WITH TIME SENSITIVE LOOPS :- BY PHILO MECH :- Published on Jan 26 2015 
+https://www.youtube.com/watch?v=YGWSpHJcd6Q:-
+this vedio helps us to gain knowledge on how to use stepper motor in our model, through which we can rotate the 
+cylindrical tube when it is done designing on one side, moving to the next side of the tube.
+ 
+[30] CONVERTING ROTATION TO ROTARY AND LINEAR RECIPROCATING MOTION- INSPIRE INKOGNITO-PUBLISHED ON-NOV 11 2015
 (https://youtu.be/FnjQEXBqYdY)   
 
 
