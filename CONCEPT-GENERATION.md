@@ -164,6 +164,6 @@ REFERENCES:-
 [12](https://cdn7.bigcommerce.com/s-ohhhz46/images/stencil/2048x2048/products/1357/5630/lacingeye-9508br__39192.1527094815.jpg?c=2)
 [13](https://sc02.alicdn.com/kf/HTB1.kY5IpXXXXbHXFXXq6xXFXXXj/New-2015-shoes-eyelets-and-hooks-for.jpg)
 [14](https://upload.wikimedia.org/wikipedia/commons/9/9a/Binder_clip_-_1.jpg)
-[15]](https://cdn.pixabay.com/photo/2015/05/06/12/34/screw-755183_1280.jpg)
+[15](https://cdn.pixabay.com/photo/2015/05/06/12/34/screw-755183_1280.jpg)
 [16](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Lens-ring-gaskets-01.jpg/1200px-Lens-ring-gaskets-01.jpg)
-[17]
+[17](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg/1920px-Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg)
