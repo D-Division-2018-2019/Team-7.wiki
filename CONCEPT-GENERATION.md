@@ -153,7 +153,7 @@ REFERENCES:-
 
 (9)https://www.trossenrobotics.com
 
-(10)https://cdn.instructables.com
+(10)https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwicjYygwardAhXCdisKHZnkCQMQjxx6BAgBEAI&url=https%3A%2F%2Fwww.jjrobots.com%2Fsphere-o-bot-assembly-and-user-guide%2F&psig=AOvVaw0bXu2mLYSwN1QVg3ZswBF0&ust=1536465215178047
 
-(11)
+(11)http://www.genesisventures.us/cylindrical-robot-diagram.html
 
