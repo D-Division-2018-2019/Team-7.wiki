@@ -89,15 +89,15 @@ the given pattern.
                   
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
-on a cylindrical tube . It should make the designs automatically, should be safe to use, it 
+on a cylindrical tube .  This machine should make the designs automatically, should be safe to use,  
 
-should finish designing as early as possible, it should be portable, it should design the given 
+should finish designing as early as possible, should be portable, should design the given 
 
 pattern. The size of the object given is 20 cm in length, 6 cm in diameter, the budget of the 
 
-machine should not exceed Rs.4000, it should make designs with markers,it should work 
+machine should not exceed Rs.4000,  should make designs with markers, should work 
 
-continuously for 3 hours, and the machine should be small as possible. 
+continuously for 3 hours and the machine should be small as possible. 
                     
                    
 
@@ -124,19 +124,19 @@ continuously for 3 hours, and the machine should be small as possible.
 
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created 
    
-on cylindrical tube. It should make the designs automatically, it should be safe to use,  
+on cylindrical tube. This machine should make the designs automatically, should be safe to use,  
 
-the machine should be small as possible ,it should finish designing in given time, it should 
+the machine should be small as possible, should finish designing in given time,  should 
 
-be portable to use, it should design the given pattern. The size of the object given is 20 cm 
+be portable to use, should design the given pattern. The size of the object given is 20 cm 
 
-in length, 6 cm in diameter, the budget of the machine should not exceed Rs.4000,it should be 
+in length, 6 cm in diameter, the budget of the machine should not exceed Rs.4000, should be 
 
 portable,it should make designs with markers, it should work continuously for 3 hrs.The machine 
 
-should design the pattern which will take the input from the computer, it must work automatically 
+should design the pattern which will take the input from the computer,  must work automatically 
 
-based on given orders, it should move automatically , it must indicate the processes.
+based on given orders, should move automatically and it must indicate the processes.
                     
 
                     
