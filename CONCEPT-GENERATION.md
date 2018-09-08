@@ -135,6 +135,10 @@ INPUTS AND OUTPUTS
 ![scanner_20180908_090206](https://user-images.githubusercontent.com/42504948/45249963-1881a680-b347-11e8-91f2-751cfa8825ee.jpg)
 [3]design 3
 
+
+![scanner_20180908_094611](https://user-images.githubusercontent.com/42504948/45250243-aad87900-b34c-11e8-9fa5-4ad8ae5da6c3.jpg)
+DESIGN 4
+
 REFERENCES:-
 [1]https://marineinsight.com
 
