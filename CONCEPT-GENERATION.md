@@ -121,6 +121,7 @@ INPUTS AND OUTPUTS
 # RING SHAPED HOLDER
 ![RING SHAPED HOLDER](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Lens-ring-gaskets-01.jpg/1200px-Lens-ring-gaskets-01.jpg)
 # CUPS AND PLUGS
+![CUPS AND PLUGS](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg/1920px-Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg)
 ![CUPS AND PLUGS](
 
 
