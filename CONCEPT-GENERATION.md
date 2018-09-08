@@ -110,22 +110,21 @@ INPUTS AND OUTPUTS
 |FEEDING OF THE MARKER|GEAR|DIRECT CONNECTION|STEPPER MOTOR|SPRING|******|
 |HOLDINGS|HOOK|CLIP|NUTS AND BOLTS|RING SHAPE HOLDER|CAPS AND PLUGS|
  
-# HOOK-![HOOK FOR CYLINDRICAL TUBE](https://cdn7.bigcommerce.com/s-ohhhz46/images/stencil/2048x2048/products/1357/5630/lacingeye-9508br__39192.1527094815.jpg?c=2)
-![HOOK FOR MARKER](https://sc02.alicdn.com/kf/HTB1.kY5IpXXXXbHXFXXq6xXFXXXj/New-2015-shoes-eyelets-and-hooks-for.jpg)  
-
+# HOOK-![HOOK FOR CYLINDRICAL TUBE](https://cdn7.bigcommerce.com/s-ohhhz46/images/stencil/2048x2048/products/1357/5630/lacingeye-9508br__39192.1527094815.jpg?c=2)[12]
+![HOOK FOR MARKER](https://sc02.alicdn.com/kf/HTB1.kY5IpXXXXbHXFXXq6xXFXXXj/New-2015-shoes-eyelets-and-hooks-for.jpg)[3]  
+[fig no.-1-hook for cylindrical tunbe]
+[fig no.-2-hook for marker]
 # CLIPS
-![CLIPS](https://upload.wikimedia.org/wikipedia/commons/9/9a/Binder_clip_-_1.jpg)
+![CLIPS](https://upload.wikimedia.org/wikipedia/commons/9/9a/Binder_clip_-_1.jpg)[14]
 
 # NUTS AND BOLTS
-![NUTS AND BOLTS](https://cdn.pixabay.com/photo/2015/05/06/12/34/screw-755183_1280.jpg)
+![NUTS AND BOLTS](https://cdn.pixabay.com/photo/2015/05/06/12/34/screw-755183_1280.jpg)[15]
 # RING SHAPED HOLDER
-![RING SHAPED HOLDER](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Lens-ring-gaskets-01.jpg/1200px-Lens-ring-gaskets-01.jpg)
+![RING SHAPED HOLDER](https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Lens-ring-gaskets-01.jpg/1200px-Lens-ring-gaskets-01.jpg)[16]
 # CUPS AND PLUGS
-![CUPS AND PLUGS](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg/1920px-Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg)
-![CUPS AND PLUGS](
-
-
-![diagram](https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jpg)
+![CUPS AND PLUGS](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg/1920px-Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg)[17]
+![CUPS AND PLUGS]
+![diagram](https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jpg)[18]
 [1] DIAGRAM:-CYLINDRICAL DRAWING ROBOT CROSS VIEW. Design [1]
 
 
@@ -167,3 +166,4 @@ REFERENCES:-
 [15]https://cdn.pixabay.com/photo/2015/05/06/12/34/screw-755183_1280.jpg
 [16]https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Lens-ring-gaskets-01.jpg/1200px-Lens-ring-gaskets-01.jpg
 [17]https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg/1920px-Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg
+[18]https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jpg
