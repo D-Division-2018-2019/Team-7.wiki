@@ -141,17 +141,19 @@ REFERENCES:-
 
 (3)https://simple.m.wikipedia.org
 
-(4)www.newworldencyclopedia.org
+(4)https://www.newworldencyclopedia.org
 
 (5)https://www.explainthatstuff.com
 
 (6)https://en.m.wikipedia.org
 
-(7)www.nepcorp.com
+(7)https://www.nepcorp.com
 
 (8)https://en.mwikipedia.org>wiki>piezosensor
 
-(9)www.trossenrobotics.com
+(9)https://www.trossenrobotics.com
 
-(10)
+(10)https://cdn.instructables.com
+
+(11)
 
