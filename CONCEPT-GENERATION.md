@@ -1,4 +1,4 @@
-# USE CASE DIAGRAM
+#  CONCEPT GENERATION
 
 ## PROBLEM DEFINATION : 
 
@@ -125,11 +125,14 @@ INPUTS AND OUTPUTS
 
 
 ![diagram](https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jpg)
-[1] DIAGRAM:-CYLINDRICAL DRAWING ROBOT CROSS VIEW.
+[1] DIAGRAM:-CYLINDRICAL DRAWING ROBOT CROSS VIEW. Design [1]
 
 
 ![scanner_20180908_085845](https://user-images.githubusercontent.com/42504948/45249935-942f2380-b346-11e8-923f-bc136832db69.jpg)
-[2]design 1
+[2]design 2
+
+![scanner_20180908_090206](https://user-images.githubusercontent.com/42504948/45249963-1881a680-b347-11e8-91f2-751cfa8825ee.jpg)
+[3]design 3
 
 REFERENCES:-
 (1)https://marineinsight.com
