@@ -1,6 +1,6 @@
 # CYLINDRICAL DRAWING ROBOT
 
-## PROBLEM DEFINATION
+## NEED STATEMENT
 
 
 "Design a machine which can make styles and patterns which are to be created on cylindrical tube.
