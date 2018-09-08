@@ -128,8 +128,8 @@ INPUTS AND OUTPUTS
 [1] DIAGRAM:-CYLINDRICAL DRAWING ROBOT CROSS VIEW.
 
 
-![img-20180907-wa0060](https://user-images.githubusercontent.com/42495858/45235337-2eb34680-b2f6-11e8-9609-89124c6b987f.jpg)
-[2] DIAGRAM:CYLINDRICAL DRAWING ROBOT FRONT VIEW.
+![scanner_20180908_085845](https://user-images.githubusercontent.com/42504948/45249935-942f2380-b346-11e8-923f-bc136832db69.jpg)
+[2]design 1
 
 REFERENCES:-
 (1)https://marineinsight.com
