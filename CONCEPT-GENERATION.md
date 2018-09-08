@@ -1,6 +1,6 @@
 #  CONCEPT GENERATION
 
-## PROBLEM DEFINATION : 
+## PROBLEM DEFINITION : 
 
 "Design a cylindrical drawing robot which can make styles and patterns which are to be created on 
 cylindrical tube. It should make the designs automatically, it should be safe to use, it should 
