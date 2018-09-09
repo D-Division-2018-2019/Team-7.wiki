@@ -113,22 +113,12 @@ INPUTS AND OUTPUTS
 
  
 
-[1] DIAGRAM:-CYLINDRICAL DRAWING ROBOT CROSS VIEW. Design [1]
-![diagram](https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jpg)[18]
+
 
 
 
 [2]design 2
 ![scanner_20180908_085845](https://user-images.githubusercontent.com/42504948/45249935-942f2380-b346-11e8-923f-bc136832db69.jpg)
-
-
-[3]design 3
-![scanner_20180908_090206](https://user-images.githubusercontent.com/42504948/45249963-1881a680-b347-11e8-91f2-751cfa8825ee.jpg)
-
-
-
-DESIGN 4
-![scanner_20180908_094611](https://user-images.githubusercontent.com/42504948/45250243-aad87900-b34c-11e8-9fa5-4ad8ae5da6c3.jpg)
 
 
 REFERENCES:-
