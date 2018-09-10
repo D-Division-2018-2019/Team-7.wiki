@@ -95,10 +95,6 @@ INPUTS AND OUTPUTS
 ![glass box](https://user-images.githubusercontent.com/42585095/45207666-6b6f3700-b23d-11e8-813e-00a3bee7f795.png)
 
 
-# Glass box with systems:
-
-![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
-
 # MORPHOLOGICAL CHART:
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|MEAN 5
 |--------|------|------|------|------|------|
@@ -157,4 +153,11 @@ REFERENCES:-
 [17]https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg/1920px-Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg
 
 [18]https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jpg
+
+
+
+# Glass box with systems:
+
+![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
+
 
