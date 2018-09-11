@@ -104,18 +104,21 @@ INPUTS AND OUTPUTS
 |MOVEMENT OF THE CYLINDRICAL TUBE|![2018-09-07 21](https://user-images.githubusercontent.com/42504948/45256435-1d307400-b3b4-11e8-8318-a08a4e26578c.png) GEAR|![2018-09-07 22](https://user-images.githubusercontent.com/42504948/45256491-916b1780-b3b4-11e8-84ca-3d3028ee891d.png) DC- MOTOR|![2018-09-07 23](https://user-images.githubusercontent.com/42504948/45256507-d0996880-b3b4-11e8-84df-e30b5304355a.png) PULLEYS|![2018-09-07 24](https://user-images.githubusercontent.com/42504948/45256521-0b030580-b3b5-11e8-808d-d1e892735c95.png) STEERING MECHANISM|******|
 |BASE OF THE MACHINE|![2018-09-07 25](https://user-images.githubusercontent.com/42504948/45256533-40a7ee80-b3b5-11e8-99ea-9773ee5b2e24.png) WHEELS|![2018-09-07 26](https://user-images.githubusercontent.com/42504948/45256551-76e56e00-b3b5-11e8-932b-5034c1ab566e.png) RUBBER BUSHES|![2018-09-07 27](https://user-images.githubusercontent.com/42504948/45256562-ae541a80-b3b5-11e8-9922-4f41da9959c6.png) STAND|![2018-09-07 28](https://user-images.githubusercontent.com/42504948/45256571-d8a5d800-b3b5-11e8-898e-741e79ce912b.png) WOODEN LEGS|*****|
 |HOLDINGS|![2018-09-07 29](https://user-images.githubusercontent.com/42504948/45256675-71892300-b3b7-11e8-8291-ba40fbf81273.png) HOOK|![2018-09-07 30](https://user-images.githubusercontent.com/42504948/45256690-a301ee80-b3b7-11e8-8f22-862828330981.png) CLIP|![2018-09-07 31](https://user-images.githubusercontent.com/42504948/45256711-02f89500-b3b8-11e8-98e5-398f4fac0232.png)NUTS AND BOLTS|![2018-09-07 32](https://user-images.githubusercontent.com/42504948/45256726-39ceab00-b3b8-11e8-9b52-3d661b99b7f1.png) RING SHAPE HOLDER|![2018-09-07 33](https://user-images.githubusercontent.com/42504948/45256742-77cbcf00-b3b8-11e8-8bae-858ea584be2e.png) CAPS AND PLUGS|
-|FEEDING OF THE MARKER|GEAR|DIRECT CONNECTION|STEPPER MOTOR|SPRING|******|
+|FEEDING OF THE MARKER|GEAR|DIRECT CONNECTION|SERVO MOTOR|SPRING|******|
 
 
  
 
 
 [1]DESIGN 1
-![img-20180909-wa0008](https://user-images.githubusercontent.com/42495858/45326912-f4a2a880-b572-11e8-93a6-9814f1ef9221.jpg)
+![img-20180909-wa0010](https://user-images.githubusercontent.com/42495858/45326916-f5d3d580-b572-11e8-99c4-c2f6391655bc.jpg)
+
 [2] DESIGN 2
 ![img-20180909-wa0009](https://user-images.githubusercontent.com/42495858/45326914-f53b3f00-b572-11e8-9290-3f48764eaa19.jpg)
+
 [3] DESIGN 3
-![img-20180909-wa0010](https://user-images.githubusercontent.com/42495858/45326916-f5d3d580-b572-11e8-99c4-c2f6391655bc.jpg)
+![img-20180909-wa0008](https://user-images.githubusercontent.com/42495858/45326912-f4a2a880-b572-11e8-93a6-9814f1ef9221.jpg)
+
 [4]design 4
 ![scanner_20180908_085845](https://user-images.githubusercontent.com/42504948/45249935-942f2380-b346-11e8-923f-bc136832db69.jpg)
 
