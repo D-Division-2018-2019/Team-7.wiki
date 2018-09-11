@@ -125,7 +125,8 @@ INPUTS AND OUTPUTS
 
 
 [4]design 4
-![img-20180909-wa0009](https://user-images.githubusercontent.com/42495858/45326914-f53b3f00-b572-11e8-9290-3f48764eaa19.jpg)
+![scanner_20180911_140356](https://user-images.githubusercontent.com/42504948/45348557-a28e7100-b5cc-11e8-9130-beccf97c1fd1.jpg)
+
 
 
 REFERENCES:-
