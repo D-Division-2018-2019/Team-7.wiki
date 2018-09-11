@@ -120,7 +120,7 @@ INPUTS AND OUTPUTS
 
 
 [3] DESIGN 3
-![scanner_20180911_140440](https://user-images.githubusercontent.com/42504948/45348492-77a41d00-b5cc-11e8-9d0e-b19716fec475.jpg)
+![scanner_20180911_141947](https://user-images.githubusercontent.com/42504948/45349374-b89d3100-b5ce-11e8-9ad5-baf3e47266dd.jpg)
 
 
 
