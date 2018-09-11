@@ -113,14 +113,15 @@ INPUTS AND OUTPUTS
 [1]DESIGN 1
 ![img-20180909-wa0010](https://user-images.githubusercontent.com/42495858/45326916-f5d3d580-b572-11e8-99c4-c2f6391655bc.jpg)
 
-[2] DESIGN 2
-![img-20180909-wa0009](https://user-images.githubusercontent.com/42495858/45326914-f53b3f00-b572-11e8-9290-3f48764eaa19.jpg)
+[2] DESIGN 2 
+![scanner_20180908_085845](https://user-images.githubusercontent.com/42504948/45249935-942f2380-b346-11e8-923f-bc136832db69.jpg)
+
 
 [3] DESIGN 3
 ![img-20180909-wa0008](https://user-images.githubusercontent.com/42495858/45326912-f4a2a880-b572-11e8-93a6-9814f1ef9221.jpg)
 
 [4]design 4
-![scanner_20180908_085845](https://user-images.githubusercontent.com/42504948/45249935-942f2380-b346-11e8-923f-bc136832db69.jpg)
+![img-20180909-wa0009](https://user-images.githubusercontent.com/42495858/45326914-f53b3f00-b572-11e8-9290-3f48764eaa19.jpg)
 
 
 REFERENCES:-
