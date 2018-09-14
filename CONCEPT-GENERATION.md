@@ -116,7 +116,8 @@ INPUTS AND OUTPUTS
 
 
 [2] DESIGN 2 
-![scanner_20180911_140531](https://user-images.githubusercontent.com/42504948/45348448-4af00580-b5cc-11e8-8af9-f1bd34eaf594.jpg)
+![scanner_20180911_172425](https://user-images.githubusercontent.com/42504948/45536481-466f5b00-b81f-11e8-89f6-944caa0e3e92.jpg)
+
 
 
 
