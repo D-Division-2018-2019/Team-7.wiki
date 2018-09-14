@@ -134,6 +134,30 @@ INPUTS AND OUTPUTS
 
 
 
+# WEIGHTAGE
+|OBJECTIVES|WEIGHTAGE|
+|----------|---------
+|SAFETY|9
+|TIME OF PREPARING DESIGN|8
+|SIZE OF THE OBJECT|7
+|USE OF STANDARD PARTS|6
+|PORTABILITY|5|
+|COST|4
+
+# PUGH CHART:-
+|OBJECTIVES|DESIGN 1|DESIGN 2|DESIGN 3| DESIGN 4
+|----------|--------|--------|--------|----------
+|SAFETY|++|DATUM|+|+|
+|TIME OF PREPARING DESIGN|++|DATUM|+|-
+|SIZE OF THE OBJECT|++|DATUM|+|+
+|USE OF STANDARD PARTS|++|DATUM|+|+
+|PORTABILITY|++|DATUM|+|+
+|COAST|++|DATUM|+|+
+|SCORE OF POSITIVE(+)|80|DATUM|40|32
+|SCORE OF NEGATIVE(-)|O|DATUM|O|1
+|TOTAL SCORE|80|DATUM|40|31
+SO THE DESIGN TO BE SECLECTED WILL BE DESIGN NO. 1 THE UPPER MARKER CYLINDRICAL ROBOT
+***
 
 REFERENCES:-
 [1]https://marineinsight.com
@@ -171,35 +195,3 @@ REFERENCES:-
 [17]https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg/1920px-Compression_fitting_isolating_valve_15mm_screwdriver_turn.jpg
 
 [18]https://user-images.githubusercontent.com/42496070/45230318-1c311100-b2e6-11e8-8176-079a5c837e86.jpg
-
-
-
-# Glass box with systems:
-
-![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
-
-# WEIGHTAGE
-|OBJECTIVES|WEIGHTAGE|
-|----------|---------
-|SAFETY|9
-|TIME OF PREPARING DESIGN|8
-|SIZE OF THE OBJECT|7
-|USE OF STANDARD PARTS|6
-|PORTABILITY|5|
-|COST|4
-
-# PUGH CHART:-
-|OBJECTIVES|DESIGN 1|DESIGN 2|DESIGN 3| DESIGN 4
-|----------|--------|--------|--------|----------
-|SAFETY|++|DATUM|+|+|
-|TIME OF PREPARING DESIGN|++|DATUM|+|-
-|SIZE OF THE OBJECT|++|DATUM|+|+
-|USE OF STANDARD PARTS|++|DATUM|+|+
-|PORTABILITY|++|DATUM|+|+
-|COAST|++|DATUM|+|+
-|SCORE OF POSITIVE(+)|80|DATUM|40|32
-|SCORE OF NEGATIVE(-)|O|DATUM|O|1
-|TOTAL SCORE|80|DATUM|40|31
-SO THE DESIGN TO BE SECLECTED WILL BE DESIGN NO. 1 THE UPPER MARKER CYLINDRICAL ROBOT
-***
-
