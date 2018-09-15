@@ -1,6 +1,12 @@
 # PRODUCT ARCHITECTURE
 
 
+# Clustring:
+![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
+
+
+
+
 SUBSYSTEMS LIST
 
 |Sr.no|Functions|Sub functions|
@@ -10,9 +16,6 @@ SUBSYSTEMS LIST
 |3.|INPUT FROM THE COMPUTER|Coding,Arduino with matlab|
 
 
-
-# Clustring:
-![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
 
 INTERACTIONS
 
