@@ -1,7 +1,8 @@
 # PRODUCT ARCHITECTURE
 
 # Clustring:
-![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
+![2018-09-14 2 _li](https://user-images.githubusercontent.com/42504948/45582120-0f08b900-b8c8-11e8-9cf1-d3bb4eed6d5a.jpg)
+
 
 
 SUBSYSTEMS LIST
