@@ -14,6 +14,13 @@ Function 3:
 
 SUBSYSTEMS LIST
 
+|Sr.no|Functions|Subfunctions|
+|-----|---------|------------|
+|!.|Loading of cylindrical tube|Indication, accepted by the machine|
+
+|2.|Input design from computer|Accepting the design,Flow of design|
+|3.|Marker|Indication,Loading of marker accepted by machine|
+|4.|Designing process system|Movement of cylindrical tube,Movement of marker,Feeding the marker,Preparing the design|
 
 
 
