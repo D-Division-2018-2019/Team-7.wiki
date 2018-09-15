@@ -2,3 +2,6 @@
 
 # Clustring:
 ![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
+
+Function 1:
+![function 1](https://user-images.githubusercontent.com/42504948/45581536-900e8300-b8bd-11e8-9bc2-41d79f688898.png)
