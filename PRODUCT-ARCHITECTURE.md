@@ -9,3 +9,7 @@ Function 1:
 Function 2:
 ![function 2](https://user-images.githubusercontent.com/42504948/45581545-b2a09c00-b8bd-11e8-9918-11f3d6a1e3af.png)
 
+Function 3:
+![function 3](https://user-images.githubusercontent.com/42504948/45581554-d8c63c00-b8bd-11e8-8266-df4620fb9ac1.png)
+
+
