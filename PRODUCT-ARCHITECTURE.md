@@ -5,3 +5,7 @@
 
 Function 1:
 ![function 1](https://user-images.githubusercontent.com/42504948/45581536-900e8300-b8bd-11e8-9bc2-41d79f688898.png)
+
+Function 2:
+![function 2](https://user-images.githubusercontent.com/42504948/45581545-b2a09c00-b8bd-11e8-9918-11f3d6a1e3af.png)
+
