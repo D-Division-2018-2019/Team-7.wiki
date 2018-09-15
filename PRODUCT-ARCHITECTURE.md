@@ -16,23 +16,26 @@ SUBSYSTEMS LIST
 
 INTERACTIONS
 
-|Energy interaction|Movement of cylindrical tube,Power.|
+|Energy interaction||                                  |
 |------------------|-----------------------------------|
-|                   |Movement of Marker,Motor.|
-|                   |Feeding of marker,Motor.|
-|                    |Preparing Design,Motor.| 
+|                  |Movement of cylindrical tube,Power.
+|                  |Movement of Marker,Motor.|
+|                  |Feeding of marker,Motor.|
+|                  |Preparing Design,Motor.| 
                     
                    
 
-|DATA INTERACTION|Indication,Loading of cylindrical tube.|
-|----------------|---------------------------------------|                 
+|DATA INTERACTION|                                       |
+|----------------|---------------------------------------|  
+|                |Indication,Loading of cylindrical tube.|               
 |                |Indication,Loading of marker.|
 |                |Input signal,Movement of marker|
 |                |Input signal,Movement of cylindrical tube|
 
-|MATERIAL INTERACTION|Cylindircal tube, Holdings.|
+|MATERIAL INTERACTION|                           |
 |--------------------|---------------------------|
-|                     |Marker,Holdings.|
+|                    |Cylindircal tube, Holdings.|             
+|                    |Marker,Holdings.|
 |                    |Cylindrical tube,Marker|
 
 # JUSTIFICATION CHART:-
