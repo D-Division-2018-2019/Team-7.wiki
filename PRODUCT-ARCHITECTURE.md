@@ -1,9 +1,5 @@
 # PRODUCT ARCHITECTURE
 
-# Clustring:
-![2018-09-14 2 _li](https://user-images.githubusercontent.com/42504948/45582120-0f08b900-b8c8-11e8-9cf1-d3bb4eed6d5a.jpg)
-
-
 
 SUBSYSTEMS LIST
 
@@ -13,6 +9,9 @@ SUBSYSTEMS LIST
 |2.|CYLINDRICAL TUBE MOVEMENT|Rotating and Horizontal movement|
 |3.|INPUT FROM THE COMPUTER||
 |4.|Designing process system|Movement of cylindrical tube,Movement of marker,Feeding the marker,Preparing the design|
+
+# Clustring:
+![2018-09-14 2 _li](https://user-images.githubusercontent.com/42504948/45582120-0f08b900-b8c8-11e8-9cf1-d3bb4eed6d5a.jpg)
 
 INTERACTIONS
 
