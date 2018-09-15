@@ -8,16 +8,6 @@ SUBSYSTEMS LIST
 |1.|MARKER MOVEMENT|Feeding the marker,Vertical movement of the marker|
 |2.|CYLINDRICAL TUBE MOVEMENT| Clockwise and Anticlockwise Rotation and Horizontal movement|
 |3.|INPUT FROM THE COMPUTER|Coding,Arduino with matlab|
-.
-.
-.
-.
-.
-.
-.
-.
-
-
 
 
 
