@@ -6,9 +6,8 @@ SUBSYSTEMS LIST
 |Sr.no|Functions|Sub functions|
 |-----|---------|------------|
 |1.|MARKER MOVEMENT|Feeding the marker,Vertical movement of the marker|
-|2.|CYLINDRICAL TUBE MOVEMENT|Rotating and Horizontal movement|
-|3.|INPUT FROM THE COMPUTER||
-|4.|Designing process system|Movement of cylindrical tube,Movement of marker,Feeding the marker,Preparing the design|
+|2.|CYLINDRICAL TUBE MOVEMENT| Clockwise and Anticlockwise Rotation and Horizontal movement|
+|3.|INPUT FROM THE COMPUTER|Coding,Arduino with matlab|
 
 # Clustring:
 ![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
