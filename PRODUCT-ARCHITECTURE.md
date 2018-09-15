@@ -38,7 +38,8 @@ INTERACTIONS
 |                |Input signal,Movement of cylindrical tube|
 
 |MATERIAL INTERACTION|Cylindircal tube, Holdings.|
-|--------------------|Marker,Holdings.|
+|--------------------|---------------------------|
+|                     |Marker,Holdings.|
 |                    |Cylindrical tube,Marker|
 
 
