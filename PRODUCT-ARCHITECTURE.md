@@ -21,5 +21,26 @@ SUBSYSTEMS LIST
 |3.|Marker|Indication,Loading of marker accepted by machine|
 |4.|Designing process system|Movement of cylindrical tube,Movement of marker,Feeding the marker,Preparing the design|
 
+INTERACTIONS
+
+|Energy interaction|Movement of cylindrical tube,Power.|
+|------------------|-----------------------------------|
+|                   |Movement of Marker,Motor.|
+|                   |Feeding of marker,Motor.|
+|                    |Preparing Design,Motor.| 
+                    
+                   
+
+|DATA INTERACTION|Indication,Loading of cylindrical tube.|
+|----------------|---------------------------------------|                 
+|                |Indication,Loading of marker.|
+|                |Input signal,Movement of marker|
+|                |Input signal,Movement of cylindrical tube|
+
+|MATERIAL INTERACTION|Cylindircal tube, Holdings.|
+|--------------------|Marker,Holdings.|
+|                    |Cylindrical tube,Marker|
+
+
 
 
