@@ -7,16 +7,16 @@
 
 SUBSYSTEMS LIST
 
-|Sr.no|Functions|Subfunctions|
+|Sr.no|Functions|Sub functions|
 |-----|---------|------------|
-|!.|Loading of cylindrical tube|Indication, accepted by the machine|
-|2.|Input design from computer|Accepting the design,Flow of design|
-|3.|Marker|Indication,Loading of marker accepted by machine|
+|!.|MARKER MOVEMENT|Feeding the marker,Vertical movement of the marker|
+|2.|CYLINDRICAL TUBE MOVEMENT|Rotating and Horizontal movement|
+|3.|INPUT FROM THE COMPUTER||
 |4.|Designing process system|Movement of cylindrical tube,Movement of marker,Feeding the marker,Preparing the design|
 
 INTERACTIONS
 
-|Energy interaction||                                  |
+|Energy interaction|                                  |
 |------------------|-----------------------------------|
 |                  |Movement of cylindrical tube,Power.
 |                  |Movement of Marker,Motor.|
