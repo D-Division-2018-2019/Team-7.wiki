@@ -57,6 +57,7 @@ INTERACTIONS
 
 # MARKER UNIT :-
 |------------|VERTICAL MOVEMENT|LINE|
+|------------|-----------------|----|
 |MATERIAL|0|0|
 |DESIGN|1|1|
 |ENERGY|1|1|
@@ -67,6 +68,7 @@ DATA AND ENERGY INTERACTIONS ARE RESPONSIBLE FOR MOVEMENT OF THE MARKER
 
 # INPUT UNIT:-
 |-----------|CODING|
+|-----------|------|
 |MATERIAL|0|
 |DESIGN|1|
 |ENERGY|1|
