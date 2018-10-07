@@ -2,7 +2,9 @@
 
 
 # Clustering:
-![glass box](https://user-images.githubusercontent.com/42585095/45227860-6084c880-b276-11e8-9212-90bc498572ec.png)
+
+![use case 2](https://user-images.githubusercontent.com/42585095/46578480-48dc6380-ca1f-11e8-8c2d-7664abd1e0ec.png)
+
 
 
 
