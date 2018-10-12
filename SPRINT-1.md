@@ -10,8 +10,15 @@
 |5|MICRO CONTROLLER|ARDUINO UNO|UNO R3|1|-------|
 |6|DC MOTOR|-------|30 GM|1|------|
 |7|RACK AND PINON|METALS|------|1|------|
+|8|ULTRASONIC SENSOR|-----|-----|1|-------|
+|9|MOTOR DRIVER|METALS|L-298 IS REQUIRED|1|-------|
 
-# CIRCUIT DIAGRAM
+# CIRCUIT DIAGRAM:-
+
+![github](https://user-images.githubusercontent.com/42495858/46885168-d3382380-ce74-11e8-991a-25d0a83d9d41.jpg)
+[1] CIRCUIT DIAGRAM OF CYLINDRICAL ROBOT
+
+# FLOW CHART:-
 
 
 
