@@ -15,8 +15,8 @@
 
 # CIRCUIT DIAGRAM:-
 
-![github](https://user-images.githubusercontent.com/42495858/46885168-d3382380-ce74-11e8-991a-25d0a83d9d41.jpg)
-[1] CIRCUIT DIAGRAM OF CYLINDRICAL ROBOT
+![github 4](https://user-images.githubusercontent.com/42495858/46900599-65b2e400-cec2-11e8-9097-2f1931f1847c.png)
+
 
 # FLOW CHART:-
 
