@@ -20,8 +20,7 @@
 
 # FLOW CHART:-
 
-![github 3](https://user-images.githubusercontent.com/42495858/46889009-d553af80-ce7f-11e8-943d-415871ba863b.jpg)
-
+![untitled diagram](https://user-images.githubusercontent.com/42504948/46913279-c2d49580-cfa7-11e8-834e-47c1465bed47.jpg)
 
 [2]FLOW CHART OF CYLINDRICAL ROBOT
 
