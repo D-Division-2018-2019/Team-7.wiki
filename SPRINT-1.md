@@ -27,6 +27,7 @@
 
 ## SPRINT 2
 # CIRCUIT DIAGRAM:-
+![github44](https://user-images.githubusercontent.com/42495858/47664120-689d1c80-dbc4-11e8-99b7-95ff0a4ddc2e.png)
 
 
 
