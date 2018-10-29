@@ -15,8 +15,7 @@
 
 # CIRCUIT DIAGRAM:-
 
-![github 24](https://user-images.githubusercontent.com/42495858/47668201-ca15b900-dbcd-11e8-97bc-2926e36a79b0.png)
-
+![screenshot 36](https://user-images.githubusercontent.com/42495858/47668407-588a3a80-dbce-11e8-863a-d1d47a1aa700.png)
 
 
 # FLOW CHART:-
