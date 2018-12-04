@@ -15,12 +15,12 @@
 
 ## CIRCUIT DIAGRAM:-
 
-![screenshot 37](https://user-images.githubusercontent.com/42495858/47700267-e3554e80-dc3b-11e8-89ea-cfdab80fc164.png)
+
 
 
 ##  FLOW CHART:-
 
-![untitled diagram](https://user-images.githubusercontent.com/42504948/46913279-c2d49580-cfa7-11e8-834e-47c1465bed47.jpg)
+
 
 [2]FLOW CHART OF CYLINDRICAL ROBOT
 
