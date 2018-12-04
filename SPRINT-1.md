@@ -45,3 +45,8 @@
 
 # CIRCUIT DIAGRAM
 
+![github 5](https://user-images.githubusercontent.com/42495858/49448376-c5f93e80-f7fe-11e8-91be-986817528129.png)
+
+# FLOW CHART
+
+
