@@ -238,6 +238,11 @@ engraving tool for pen,you can create designs in hard objects designs .
 
 You may use  just any round or egg shape object between 1.25"  and 4.25"in diameter .
 
+# RACK AND PINION MECHANISM
+
+   A rack is a type of linear actuator that comprises a pair of gears which convert rotational motion into linear motion.
+
+
 # PRINTING MECHANISM:-
 The inked plate presses onto a soft  roller transferring the printed images onto it then the roller presses against the printing surface so instead of the press directly printing the surface the printed image is first offset to the roller and only then transferred across
 ![PRINTING MECHANISM](https://upload.wikimedia.org/wikipedia/en/9/96/Fab%40Home_Model_2_3D_printer.jpg)
