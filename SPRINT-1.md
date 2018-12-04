@@ -49,4 +49,9 @@
 
 # FLOW CHART
 
+![github6](https://user-images.githubusercontent.com/42495858/49448401-d14c6a00-f7fe-11e8-97fb-2a87b138f9f8.jpg)
 
+# BILL OF MATERIALS
+|SL.NO|PART NAME|MATERIAL MADE UP OF|DESCRIPTION PART|QUANTITY REQUIRED|FABRICATION PROCESS|
+|-----|---------|-------------------|----------------|-----------------|-------------------|
+|1|STAND TO HOLD STEPPER|ACRYLIC SHEET|
