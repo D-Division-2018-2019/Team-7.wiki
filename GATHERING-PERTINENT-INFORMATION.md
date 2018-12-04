@@ -5,11 +5,8 @@
 ##  Information:
 
 
-This is the machine which can make varieties of designs on cylindrical tube.The components used 
- 
-are-stepper motor, cylindrical objects, marker, nut and bolts,pen holder,PCB or bread board,
-
-power supply,servo motors,soldering wire,screw driver, drilling machine,software like-arduino IDE,
+This is the machine which can make varieties of designs on cylindrical tube.The components used are-
+stepper motor, cylindrical objects, marker, nut and bolts,pen holder,PCB or bread board,power supply,servo motors,soldering wire,screw driver, drilling machine,software like-arduino IDE,dc motor
 
 matlab with arduino.
 
@@ -100,6 +97,9 @@ enhancing original product or circuit.In this prototyping process'the components
 together by melting or using filler metal which is having a low melting point compared to adjoining 
 
 metals.
+
+# DC MOTOR
+   A DC MOTOR is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy .The most common type rely on the forces produced by magnetic fields.
 
                     
 # SERVO MOTOR
