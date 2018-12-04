@@ -21,6 +21,7 @@
 
 ##  FLOW CHART:-
 
+![github7](https://user-images.githubusercontent.com/42495858/49465613-0c14c900-f824-11e8-95b6-7e6a83ff7b94.png)
 
 
 
