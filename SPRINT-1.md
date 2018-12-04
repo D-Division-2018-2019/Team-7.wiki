@@ -13,23 +13,25 @@
 |8|ULTRASONIC SENSOR|NIL|NIL|1|NIL|
 |9|MOTOR DRIVER|METALS|L-298 IS REQUIRED|1|NIL|
 
-# CIRCUIT DIAGRAM:-
+## CIRCUIT DIAGRAM:-
 
 ![screenshot 37](https://user-images.githubusercontent.com/42495858/47700267-e3554e80-dc3b-11e8-89ea-cfdab80fc164.png)
 
 
-# FLOW CHART:-
+##  FLOW CHART:-
 
 ![untitled diagram](https://user-images.githubusercontent.com/42504948/46913279-c2d49580-cfa7-11e8-834e-47c1465bed47.jpg)
 
 [2]FLOW CHART OF CYLINDRICAL ROBOT
 
 
-## SPRINT 2
-# CIRCUIT DIAGRAM:-
+#  SPRINT 2
+
+##  CIRCUIT DIAGRAM:-
 ![github44](https://user-images.githubusercontent.com/42495858/47664120-689d1c80-dbc4-11e8-99b7-95ff0a4ddc2e.png)
 
-# BILL OF MATERIALS
+##  BILL OF MATERIALS
+
 |SL.NO|PART NAME|MATERIAL MADE UP OF|DESCRIPTION PART| QUANTITY REQUIRED|FABRICATION PROCESS|
 |-----|---------|-------------------|----------------|------------------|-------------------|
 |1|STAND TO HOLD THE CYLINDER|ACRYLIC SHEET|DIAMETER=2 OR 3CM HEIGHT=15CM|4|CUTTING AND BENDING|
@@ -41,19 +43,19 @@
 |7|CLAMPS|STEEL|SMALL SIZE |2 OR 4|NIL|
 |8|MOTOR DRIVER|NIL|L-298D|1 OR 2|NIL|
 
-## SPRINT 3
+#  SPRINT 3
 
-# CIRCUIT DIAGRAM
+##  CIRCUIT DIAGRAM
 
 ![github 5](https://user-images.githubusercontent.com/42495858/49448376-c5f93e80-f7fe-11e8-91be-986817528129.png)
 
-# FLOW CHART
+##  FLOW CHART
 
 ![github6](https://user-images.githubusercontent.com/42495858/49448401-d14c6a00-f7fe-11e8-97fb-2a87b138f9f8.jpg)
 
 [3]FLOW CHART OF THE MARKER
 
-# BILL OF MATERIALS
+##  BILL OF MATERIALS
 |SL.NO|PART NAME|MATERIAL MADE UP OF|DESCRIPTION PART|QUANTITY REQUIRED|FABRICATION PROCESS|
 |-----|---------|-------------------|----------------|-----------------|-------------------|
 |1|STAND TO HOLD STEPPER|ACRYLIC SHEET|--------------|-----------------|-------------------|
