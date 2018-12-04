@@ -15,6 +15,7 @@
 
 ## CIRCUIT DIAGRAM:-
 
+![github8](https://user-images.githubusercontent.com/42495858/49465473-bfc98900-f823-11e8-9b27-51dac0ae5d88.png)
 
 
 
