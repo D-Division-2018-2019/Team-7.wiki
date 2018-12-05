@@ -15,27 +15,29 @@
 
 ## CIRCUIT DIAGRAM:-
 
-![github8](https://user-images.githubusercontent.com/42495858/49465473-bfc98900-f823-11e8-9b27-51dac0ae5d88.png)
 
+![github 5](https://user-images.githubusercontent.com/42495858/49448376-c5f93e80-f7fe-11e8-91be-986817528129.png)
 
 
 ##  FLOW CHART:-
 
-![github7](https://user-images.githubusercontent.com/42495858/49465613-0c14c900-f824-11e8-95b6-7e6a83ff7b94.png)
+![github6](https://user-images.githubusercontent.com/42495858/49465891-a96ffd00-f824-11e8-8608-4b6f7c7d1a38.jpg)
 
 
-
-[2]FLOW CHART OF CYLINDRICAL ROBOT
+[2]FLOW CHART MARKER
 
 # SPRINT 2
+
 ## CIRCUIT DIAGRAM
 
-![github 5](https://user-images.githubusercontent.com/42495858/49448376-c5f93e80-f7fe-11e8-91be-986817528129.png)
+![github8](https://user-images.githubusercontent.com/42495858/49465473-bfc98900-f823-11e8-9b27-51dac0ae5d88.png)
+[1] CIRCUIT DIAGRAM
 
 ## FLOW CHART
 
-![github6](https://user-images.githubusercontent.com/42495858/49465891-a96ffd00-f824-11e8-8608-4b6f7c7d1a38.jpg)
+![github7](https://user-images.githubusercontent.com/42495858/49465613-0c14c900-f824-11e8-95b6-7e6a83ff7b94.png)
 
+[3]FLOW CHART
 
 ##  BILL OF MATERIALS
 
@@ -49,7 +51,7 @@
 |6|STEEL RODS|STEEL|DIAMETER= 8MM|2 OR 3|CUTTING AND BENDING|
 |7|CLAMPS|STEEL|SMALL SIZE |2 OR 4|NIL|
 |8|MOTOR DRIVER|NIL|L-298D|1 OR 2|NIL|
-|9|STAND TO HOLD STEPPER|ACRYLIC SHEET|--------------|-----------------|-------------------|
+|9|STAND TO HOLD STEPPER|ACRYLIC SHEET|L=10X5,L=15X5,L=14X5|6|NOT REQUIRED|
 |10|NUTS AND BOLTS|STEEL|DIAMATER=4MM;LENGTH=5CM|14|NOT REQUIRED|
 |11|L-CLAMPS|ALUMINIUM|SMALL SIZE|10|NOT REQUIRED|
 |12|STEPPER MOTOR|STEEL|NOT REQUIRED|1|NOT REQUIRED|
